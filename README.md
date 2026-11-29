@@ -1409,7 +1409,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Sendgrid](https://docs.sendgrid.com/api-reference/) | 基于云的SMTP提供商，允许您发送电子邮件而无需维护邮件服务器 | `apiKey` | Yes | Unknown |
 | [Sendinblue](https://developers.sendinblue.com/docs) | 提供营销和/或交易电子邮件和/或短信解决方案的服务 | `apiKey` | Yes | Unknown |
 | [Verifier](https://verifier.meetchopra.com/docs#/) | 验证给定电子邮件是否真实 | `apiKey` | Yes | Yes |
-| [ZeroBounce](https://www.zerobounce.net/docs/) | 电子邮件验证、AI评分、邮箱查找和域名搜索API | `apiKey` | Yes | Unknown |
+| [ZeroBounce](https://www.zerobounce.net/docs/) | 电子邮件验证、AI评分、邮箱查找和域名搜索API | `apiKey` | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
