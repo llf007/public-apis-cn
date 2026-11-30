@@ -1787,6 +1787,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Datacircle](https://api.datacircle.dev/v1) | 找出最好的 GTM API。我们对所有 GTM API 做基准测试，并把结果放在我们的网站上，[datacircle.dev](https://datacircle.dev) | No | Yes | Yes |
 | [Domainsdb.info](https://domainsdb.info/) | 注册域名搜索 | No | Yes | No |
 | [Freelancer](https://developers.freelancer.com) | 雇佣自由职业者完成工作 | `OAuth` | Yes | Unknown |
+| [Genaya](https://developer.genaya.com) | 💰 服务型企业的 REST API：读写预约、客户、发票、报价单、线索和任务，新事件可通过 webhook 推送；需 Genaya 付费方案（均含 14 天免费试用） | `apiKey` | Yes | No |
 | [Gmail](https://developers.google.com/gmail/api/) | 对用户收件箱的灵活RESTful访问 | `OAuth` | Yes | Unknown |
 | [Google Analytics](https://developers.google.com/analytics/) | 收集、配置和分析您的数据以触达正确的受众 | `OAuth` | Yes | Unknown |
 | [Hermoso](https://hermoso.ai/docs/) | 🆓+💰 AI 营销 API：调研竞品广告，生成图片和视频广告，发布和排期社媒内容，管理 Meta、Google、TikTok、LinkedIn 等广告投放，另提供托管的 MCP 服务，有免费套餐 | `apiKey` | Yes | Unknown |
