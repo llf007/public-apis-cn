@@ -910,6 +910,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Upwork](https://developers.upwork.com/) | 自由职业招聘板和管理系统 | `OAuth` | Yes | Unknown |
 | [USAJOBS](https://developer.usajobs.gov/) | 美国政府招聘板 | `apiKey` | Yes | Unknown |
 | [WhatJobs](https://www.whatjobs.com/affiliates) | 职位搜索引擎 | `apiKey` | Yes | Unknown |
+| [Worklittle](https://docs.worklittle.com/jobs) | 职位搜索 API：7.5M+ 个从雇主官网招聘页读取的在招职位，每小时更新，另提供 MCP 服务器 | `apiKey` | Yes | Yes |
 | [ZipRecruiter](https://www.ziprecruiter.com/publishers) | 职位搜索应用和网站 | `apiKey` | Yes | Unknown |
 
 **[⬆ 返回目录](#index)**
