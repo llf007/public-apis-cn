@@ -1856,6 +1856,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Covalent](https://www.covalenthq.com/docs/api/) | 多区块链数据聚合平台 | `apiKey` | Yes | Unknown |
 | [Etherscan](https://etherscan.io/apis) | 以太坊浏览器API | `apiKey` | Yes | Yes |
 | [Helium](https://docs.helium.com/api/blockchain/introduction/) | Helium是一个全球性的分布式热点网络，创建公共、远距离无线覆盖 | No | Yes | Unknown |
+| [Melega Space](https://melega.space/api/public/platform/catalogue) | Web3 项目发现服务的公开 Beta 只读 API 目录，适合合理频率的非商业查询，使用时需注明来源 | No | Yes | Yes |
 | [Nownodes](https://nownodes.io/) | Blockchain-as-a-service solution that provides high-quality connection via API | `apiKey` | Yes | Unknown |
 | [Steem](https://developers.steem.io/) | Blockchain-based blogging and social media website | No | No | No |
 | [The Graph](https://thegraph.com) | Indexing protocol for querying networks like Ethereum with GraphQL | `apiKey` | Yes | Unknown |
