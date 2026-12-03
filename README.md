@@ -871,6 +871,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Deepcode](https://www.deepcode.ai) | 代码审查AI | No | Yes | Unknown |
 | [Dialogflow](https://cloud.google.com/dialogflow/docs/) | 自然语言处理 | `apiKey` | Yes | Unknown |
 | [EXUDE-API](http://uttesh.com/exude-api/) | 用于过滤文本数据中停用词和词干的主要方法 | No | Yes | Yes |
+| [Giky 模型目录](https://gikyapi.com/api/catalog) | 免费只读 JSON 接口，返回图像与视频模型的可用性、输入参数和公开美元价格 | No | Yes | No |
 | [Hirak FaceAPI](https://faceapi.hirak.site/) | 人脸检测、人脸识别（带年龄/性别估计）、准确、无配额限制 | `apiKey` | Yes | Unknown |
 | [Imagga](https://imagga.com/) | 图像识别解决方案，如标记、视觉搜索、NSFW审核 | `apiKey` | Yes | Unknown |
 | [Inferdo](https://rapidapi.com/user/inferdo) | 人脸检测、图像标注、NSFW分类等计算机视觉服务 | `apiKey` | Yes | Unknown |
