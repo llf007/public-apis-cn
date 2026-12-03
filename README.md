@@ -1801,6 +1801,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [mailjet](https://www.mailjet.com/) | 可以使用API发送营销电子邮件，并发送用MJML或HTML制作的邮件模板 | `apiKey` | Yes | Unknown |
 | [markerapi](https://markerapi.com) | 商标搜索 | No | No | Unknown |
 | [ORB Intelligence](https://api.orb-intelligence.com/docs/) | 公司查询 | `apiKey` | Yes | Unknown |
+| [QuestionPunk](https://www.questionpunk.com/developers) | 🆓+💰 问卷调查与 AI 访谈平台，支持创建、编辑和发布问卷，读取答卷并导出为 JSON 或 CSV，管理 Webhook | `apiKey` | Yes | No |
 | [Redash](https://redash.io/help/user-guide/integrations-and-api/api) | 访问Redash上的查询和仪表板 | `apiKey` | Yes | Yes |
 | [Smartsheet](https://smartsheet.redoc.ly/) | 允许您以编程方式访问Smartsheet数据和账户信息 | `OAuth` | Yes | No |
 | [Square](https://developer.squareup.com/reference/square) | 简化支付流程、管理退款并帮助客户在线结账的简单方式 | `OAuth` | Yes | Unknown |
