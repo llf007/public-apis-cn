@@ -1803,6 +1803,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [ORB Intelligence](https://api.orb-intelligence.com/docs/) | 公司查询 | `apiKey` | Yes | Unknown |
 | [QuestionPunk](https://www.questionpunk.com/developers) | 🆓+💰 问卷调查与 AI 访谈平台，支持创建、编辑和发布问卷，读取答卷并导出为 JSON 或 CSV，管理 Webhook | `apiKey` | Yes | No |
 | [Redash](https://redash.io/help/user-guide/integrations-and-api/api) | 访问Redash上的查询和仪表板 | `apiKey` | Yes | Yes |
+| [Sirenic](https://api.sirenic.eu/en/api) | 🆓+💰 法国及欧洲官方企业登记数据：企业搜索、企业档案、已备案年报、KYB 档案、制裁名单筛查、增值税（VIES）和 IBAN 校验；免费 API 密钥（邮箱注册，无需银行卡）每月 150 次调用，或用 x402 按次付费 | `apiKey` | Yes | Yes |
 | [Smartsheet](https://smartsheet.redoc.ly/) | 允许您以编程方式访问Smartsheet数据和账户信息 | `OAuth` | Yes | No |
 | [Square](https://developer.squareup.com/reference/square) | 简化支付流程、管理退款并帮助客户在线结账的简单方式 | `OAuth` | Yes | Unknown |
 | [SwiftKanban](https://www.digite.com/knowledge-base/swiftkanban/article/api-for-swift-kanban-web-services/#restapi) | Kanban软件，可视化工作，提高组织的交付时间、吞吐量和生产力 | `apiKey` | Yes | Unknown |
