@@ -1301,6 +1301,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Fed Treasury](https://fiscaldata.treasury.gov/api-documentation/) | 美国财政部数据 | No | Yes | Unknown |
 | [Finage](https://finage.co.uk) | Finage是股票、货币、加密货币、指数和ETF的实时和历史数据提供商 | `apiKey` | Yes | Unknown |
 | [Financial Modeling Prep](https://site.financialmodelingprep.com/developer/docs) | 实时和历史股票数据 | `apiKey` | Yes | Unknown |
+| [FinHot 金融热榜](https://finhot.wangdada8208.xyz/agent) | 🆓 免费匿名只读的中英双语金融新闻与市场情报 API，覆盖热榜、精选、日报/周报/月报与事件时间线 | No | Yes | Yes |
 | [Finnhub](https://finnhub.io/docs/api) | 股票、货币和加密货币的实时RESTful API和Websocket | `apiKey` | Yes | Unknown |
 | [FRED](https://fred.stlouisfed.org/docs/api/fred/) | 来自圣路易斯联邦储备银行的经济数据 | `apiKey` | Yes | Yes |
 | [Front Accounting APIs](https://frontaccounting.com/fawiki/index.php?n=Devel.SimpleAPIModule) | Front会计是一款面向小型企业的多语言多货币软件 | `OAuth` | Yes | Yes |
