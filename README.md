@@ -1507,7 +1507,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Databricks](https://docs.databricks.com/dev-tools/api/latest/index.html) | 管理您的databricks账户、集群、笔记本、作业和工作区的服务 | `apiKey` | Yes | Yes |
 | [DigitalOcean Status](https://status.digitalocean.com/api) | 所有DigitalOcean服务的状态 | No | Yes | Unknown |
 | [Docker Hub](https://docs.docker.com/docker-hub/api/latest/) | 与Docker Hub交互 | `apiKey` | Yes | Yes |
-| [DomainDb Info](https://api.domainsdb.info/) | 域名搜索，查找包含特定单词/短语等的所有域名 | No | Yes | Unknown |
+| [DomainDb Info](https://api.domainsdb.info/) | 域名搜索，查找包含特定单词/短语等的所有域名 | `apiKey` | Yes | Unknown |
 | [ExtendsClass JSON Storage](https://extendsclass.com/json-storage.html) | 简单的JSON存储API | No | Yes | Yes |
 | [GeekFlare](https://apidocs.geekflare.com/docs/geekflare-api) | 为网站提供重要的测试和监控方法的大量功能 | `apiKey` | Yes | Unknown |
 | [Genderize.io](https://genderize.io) | 根据名字估算性别 | No | Yes | Yes |
@@ -1556,6 +1556,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Mocky](https://designer.mocky.io/) | 为REST API端点模拟用户定义的测试JSON | No | Yes | Yes |
 | [MY IP](https://www.myip.com/api-docs/) | 获取IP地址信息 | No | Yes | Unknown |
 | [Nationalize.io](https://nationalize.io) | 估算名字的国籍 | No | Yes | Yes |
+| [NetAPI New Domains](https://netapi.com/help/api/#search-new) | 新注册域名搜索API：按关键词或前缀查询最近1到7天注册的域名，覆盖1500多个顶级域，适用于品牌监控和仿冒、钓鱼域名发现，免费且无需Key | No | Yes | Yes |
 | [Netlify](https://docs.netlify.com/api/get-started/) | Netlify是一个面向可编程网络的托管服务 | `OAuth` | Yes | Unknown |
 | [NetworkCalc](https://networkcalc.com/api/docs) | 网络计算器，包括子网、DNS、二进制和安全工具 | No | Yes | Yes |
 | [NodeRings](https://docs.noderings.com/docs/client-api) | 💰 通过统一 API 发现、部署并管理来自独立托管服务商的计算资源 | `apiKey` | Yes | Unknown |
@@ -1790,7 +1791,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Clearbit Logo](https://clearbit.com/docs#logo-api) | 搜索公司标志并将其嵌入您的项目中 | `apiKey` | Yes | Unknown |
 | [CoworkingView](https://coworkingview.com/en/api) | 德国、西班牙、英国、荷兰和阿联酋的联合办公空间与私人办公室搜索，含运营商公布的价格和各城市市场价，免密钥 | No | Yes | No |
 | [Datacircle](https://api.datacircle.dev/v1) | 找出最好的 GTM API。我们对所有 GTM API 做基准测试，并把结果放在我们的网站上，[datacircle.dev](https://datacircle.dev) | No | Yes | Yes |
-| [Domainsdb.info](https://domainsdb.info/) | 注册域名搜索 | No | Yes | No |
+| [Domainsdb.info](https://domainsdb.info/) | 注册域名搜索 | `apiKey` | Yes | No |
 | [Freelancer](https://developers.freelancer.com) | 雇佣自由职业者完成工作 | `OAuth` | Yes | Unknown |
 | [Genaya](https://developer.genaya.com) | 💰 服务型企业的 REST API：读写预约、客户、发票、报价单、线索和任务，新事件可通过 webhook 推送；需 Genaya 付费方案（均含 14 天免费试用） | `apiKey` | Yes | No |
 | [Gmail](https://developers.google.com/gmail/api/) | 对用户收件箱的灵活RESTful访问 | `OAuth` | Yes | Unknown |
