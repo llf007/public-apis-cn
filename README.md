@@ -914,6 +914,8 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [WhatJobs](https://www.whatjobs.com/affiliates) | 职位搜索引擎 | `apiKey` | Yes | Unknown |
 | [Worklittle](https://docs.worklittle.com/jobs) | 职位搜索 API：7.5M+ 个从雇主官网招聘页读取的在招职位，每小时更新，另提供 MCP 服务器 | `apiKey` | Yes | Yes |
 | [ZipRecruiter](https://www.ziprecruiter.com/publishers) | 职位搜索应用和网站 | `apiKey` | Yes | Unknown |
+| [Tivrin](https://tivrin.com/openapi.json) | 覆盖 33,000+ 企业官网直招岗位、公开薪资中位数、RSS/JSON 订阅与免认证 MCP 接口 | No | Yes | Yes |
+
 
 **[⬆ 返回目录](#index)**
 
