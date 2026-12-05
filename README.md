@@ -909,6 +909,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Open Skills](https://github.com/workforce-data-initiative/skills-api/wiki/API-Overview) | 职位名称、技能和相关工作数据 | No | No | Unknown |
 | [Reed](https://www.reed.co.uk/developers) | 招聘板聚合器 | `apiKey` | Yes | Unknown |
 | [The Muse](https://www.themuse.com/developers/api/v2) | 招聘板和公司资料 | `apiKey` | Yes | Unknown |
+| [Tivrin](https://tivrin.com/openapi.json) | 全球 33,000+ 雇主官网直招的 600,000+ 在招职位搜索、雇主明示薪资基准、实时 SVG 招聘徽章及 8 个主题 RSS 订阅源（另提供免登录 MCP 服务器） | No | Yes | Yes |
 | [Upwork](https://developers.upwork.com/) | 自由职业招聘板和管理系统 | `OAuth` | Yes | Unknown |
 | [USAJOBS](https://developer.usajobs.gov/) | 美国政府招聘板 | `apiKey` | Yes | Unknown |
 | [WhatJobs](https://www.whatjobs.com/affiliates) | 职位搜索引擎 | `apiKey` | Yes | Unknown |
