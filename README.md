@@ -100,7 +100,6 @@
 | [孟子](https://www.langboat.com/) | 🆓+💰澜舟科技的孟子3-13B模型开源，已转型Agent平台 | `apiKey` | 是 |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | 是 |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | 是 |
-| [Free LLM API Hub](https://freellmapihub.com/) | 🆓 开放数据集（MIT），收录提供免费额度或试用额度的大模型 API 服务商，每条记录都注明核实日期并链接到服务商官方文档；提供无需认证的 JSON API、CSV 和 llms.txt | `无` | 是 |
 
 
 <img width="1425" height="435" alt="image" src="https://github.com/user-attachments/assets/54c6a0a8-981b-42a7-a1e4-ff74edf3e829" />
@@ -872,7 +871,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Deepcode](https://www.deepcode.ai) | 代码审查AI | No | Yes | Unknown |
 | [Dialogflow](https://cloud.google.com/dialogflow/docs/) | 自然语言处理 | `apiKey` | Yes | Unknown |
 | [EXUDE-API](http://uttesh.com/exude-api/) | 用于过滤文本数据中停用词和词干的主要方法 | No | Yes | Yes |
-| [Giky 模型目录](https://gikyapi.com/api/catalog) | 免费只读 JSON 接口，返回图像与视频模型的可用性、输入参数和公开美元价格 | No | Yes | No |
+| [Giky 模型目录](https://gikyapi.com/docs/#section-3) | 免费只读 JSON 接口，返回图像与视频模型的可用性、输入参数和公开美元价格 | No | Yes | No |
 | [Hirak FaceAPI](https://faceapi.hirak.site/) | 人脸检测、人脸识别（带年龄/性别估计）、准确、无配额限制 | `apiKey` | Yes | Unknown |
 | [Imagga](https://imagga.com/) | 图像识别解决方案，如标记、视觉搜索、NSFW审核 | `apiKey` | Yes | Unknown |
 | [Inferdo](https://rapidapi.com/user/inferdo) | 人脸检测、图像标注、NSFW分类等计算机视觉服务 | `apiKey` | Yes | Unknown |
@@ -911,7 +910,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Open Skills](https://github.com/workforce-data-initiative/skills-api/wiki/API-Overview) | 职位名称、技能和相关工作数据 | No | No | Unknown |
 | [Reed](https://www.reed.co.uk/developers) | 招聘板聚合器 | `apiKey` | Yes | Unknown |
 | [The Muse](https://www.themuse.com/developers/api/v2) | 招聘板和公司资料 | `apiKey` | Yes | Unknown |
-| [Tivrin](https://tivrin.com/openapi.json) | 全球 33,000+ 雇主官网直招的 600,000+ 在招职位搜索、雇主明示薪资基准、实时 SVG 招聘徽章及 8 个主题 RSS 订阅源（另提供免登录 MCP 服务器） | No | Yes | Yes |
+| [Tivrin](https://tivrin.com/) | 全球 33,000+ 雇主官网直招的 600,000+ 在招职位搜索、雇主明示薪资基准、实时 SVG 招聘徽章及 8 个主题 RSS 订阅源（另提供免登录 MCP 服务器） | No | Yes | Yes |
 | [Upwork](https://developers.upwork.com/) | 自由职业招聘板和管理系统 | `OAuth` | Yes | Unknown |
 | [USAJOBS](https://developer.usajobs.gov/) | 美国政府招聘板 | `apiKey` | Yes | Unknown |
 | [WhatJobs](https://www.whatjobs.com/affiliates) | 职位搜索引擎 | `apiKey` | Yes | Unknown |
@@ -1513,6 +1512,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Docker Hub](https://docs.docker.com/docker-hub/api/latest/) | 与Docker Hub交互 | `apiKey` | Yes | Yes |
 | [DomainDb Info](https://api.domainsdb.info/) | 域名搜索，查找包含特定单词/短语等的所有域名 | `apiKey` | Yes | Unknown |
 | [ExtendsClass JSON Storage](https://extendsclass.com/json-storage.html) | 简单的JSON存储API | No | Yes | Yes |
+| [Free LLM API Hub](https://freellmapihub.com/) | 🆓 开放数据集（MIT），收录提供免费额度或试用额度的大模型 API 服务商，每条记录注明核实日期并链接服务商官方文档；提供无需认证的 JSON API、CSV 和 llms.txt | No | Yes | Yes |
 | [GeekFlare](https://apidocs.geekflare.com/docs/geekflare-api) | 为网站提供重要的测试和监控方法的大量功能 | `apiKey` | Yes | Unknown |
 | [Genderize.io](https://genderize.io) | 根据名字估算性别 | No | Yes | Yes |
 | [GETPing](https://www.getping.info) | 用简单的GET请求触发电子邮件通知 | `apiKey` | Yes | Unknown |
