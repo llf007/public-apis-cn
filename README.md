@@ -1361,6 +1361,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Cloverly](https://www.cloverly.com/carbon-offset-documentation) | API calculates the impact of common carbon-intensive activities in real time | `apiKey` | Yes | Unknown |
 | [CO2 Offset](https://co2offset.io/api.html) | API calculates and validates the carbon footprint | No | Yes | Unknown |
 | [Danish data service Energi](https://www.energidataservice.dk/) | Open energy data from Energinet to society | No | Yes | Unknown |
+| [EU C&I BESS Grid Compliance](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) | 🆓 欧洲工商业储能 (50 kWh–5 MWh) 并网合规 (VDE-AR-N 4110 / ENTSO-E / EU 2016/631) 与 OpenAPI 只读接口 | No | Yes | Yes |
 | [GrünstromIndex](https://gruenstromindex.de/) | Green Power Index for Germany (Grünstromindex/GSI) | No | No | Yes |
 | [IQAir](https://www.iqair.com/air-pollution-data-api) | Air quality and weather data | `apiKey` | Yes | Unknown |
 | [Luchtmeetnet](https://api-docs.luchtmeetnet.nl/) | Predicted and actual air quality components for The Netherlands (RIVM) | No | Yes | Unknown |
