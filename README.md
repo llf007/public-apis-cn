@@ -866,7 +866,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [AI For Thai](https://aiforthai.in.th/index.php) | 免费的多种泰国AI API | `apiKey` | Yes | Yes |
-| [AssetFeed](https://assetfeed.com/models?utm_source=llf007-public-apis-cn&utm_medium=listing) | 托管模型 API：OCR、文本向量、重排序，以及金融帖子分类；免费账户每月 100 积分 | `apiKey` | Yes | Unknown |
+| [AssetFeed](https://assetfeed.com/models) | 托管模型 API：OCR、文本向量、重排序，以及金融帖子分类；免费账户每月 100 积分 | `apiKey` | Yes | Unknown |
 | [Clarifai](https://docs.clarifai.com/api-guide/api-overview) | 计算机视觉 | `OAuth` | Yes | Unknown |
 | [Cloudmersive](https://www.cloudmersive.com/image-recognition-and-processing-api) | 图像标注、人脸识别、NSFW分类 | `apiKey` | Yes | Yes |
 | [Deepcode](https://www.deepcode.ai) | 代码审查AI | No | Yes | Unknown |
@@ -1362,7 +1362,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Cloverly](https://www.cloverly.com/carbon-offset-documentation) | API calculates the impact of common carbon-intensive activities in real time | `apiKey` | Yes | Unknown |
 | [CO2 Offset](https://co2offset.io/api.html) | API calculates and validates the carbon footprint | No | Yes | Unknown |
 | [Danish data service Energi](https://www.energidataservice.dk/) | Open energy data from Energinet to society | No | Yes | Unknown |
-| [EU C&I BESS Grid Compliance](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) | 🆓 欧洲工商业储能 (50 kWh–5 MWh) 并网合规 (VDE-AR-N 4110 / ENTSO-E / EU 2016/631) 与 OpenAPI 只读接口 | No | Yes | Yes |
+| [EU C&I BESS Grid Compliance](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) | 欧洲工商业储能（30 kW–5 MWh）并网合规规则查询：VDE-AR-N 4105/4110，德/奥/瑞/丹规则，欧盟 CN 归类与 ADR 运输分类；OpenAPI 只读接口 | No | Yes | Unknown |
 | [GrünstromIndex](https://gruenstromindex.de/) | Green Power Index for Germany (Grünstromindex/GSI) | No | No | Yes |
 | [IQAir](https://www.iqair.com/air-pollution-data-api) | Air quality and weather data | `apiKey` | Yes | Unknown |
 | [Luchtmeetnet](https://api-docs.luchtmeetnet.nl/) | Predicted and actual air quality components for The Netherlands (RIVM) | No | Yes | Unknown |
