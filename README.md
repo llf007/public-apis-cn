@@ -866,6 +866,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [AI For Thai](https://aiforthai.in.th/index.php) | 免费的多种泰国AI API | `apiKey` | Yes | Yes |
+| [AssetFeed](https://assetfeed.com/models?utm_source=llf007-public-apis-cn&utm_medium=listing) | 托管模型 API：OCR、文本向量、重排序，以及金融帖子分类；免费账户每月 100 积分 | `apiKey` | Yes | Unknown |
 | [Clarifai](https://docs.clarifai.com/api-guide/api-overview) | 计算机视觉 | `OAuth` | Yes | Unknown |
 | [Cloudmersive](https://www.cloudmersive.com/image-recognition-and-processing-api) | 图像标注、人脸识别、NSFW分类 | `apiKey` | Yes | Yes |
 | [Deepcode](https://www.deepcode.ai) | 代码审查AI | No | Yes | Unknown |
