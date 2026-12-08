@@ -583,7 +583,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [PhishStats](https://phishstats.info/) | 网络钓鱼数据库 | No | Yes | Unknown |
 | [Privacy.com](https://privacy.com/developer/docs) | 生成特定商家和一次性使用的信用卡号码，链接回您的银行 | `apiKey` | Yes | Unknown |
 | [Pulsedive](https://pulsedive.com/api/) | 实时扫描、搜索和收集威胁情报数据 | `apiKey` | Yes | Unknown |
-| [Scanify](https://scanify.to/developers) | 链接安全检查：跟踪重定向，检查域名注册时长、仿冒品牌的相似域名和证书，返回允许、复核或拦截的结论及原因 | `apiKey` | Yes | Yes |
+| [Scanify](https://scanify.to/developers) | 链接安全检查：跟踪重定向，检查域名注册时长、仿冒品牌的相似域名和证书，返回允许、复核或拦截的结论及原因 | No | Yes | Yes |
 | [SecurityTrails](https://securitytrails.com/corp/apidocs) | 域名和IP相关信息，如当前和历史WHOIS和DNS记录 | `apiKey` | Yes | Unknown |
 | [Shodan](https://developer.shodan.io/) | 互联网连接设备的搜索引擎 | `apiKey` | Yes | Unknown |
 | [Spyse](https://spyse-dev.readme.io/reference/quick-start) | 访问所有互联网资产数据，构建强大的攻击面管理应用程序 | `apiKey` | Yes | Unknown |
@@ -1703,7 +1703,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Hirak Exchange Rates](https://rates.hirak.site/) | 162种货币和300种加密货币之间的汇率，每5分钟更新，准确，无限制 | `apiKey` | Yes | Unknown |
 | [Huobi](https://huobiapi.github.io/docs/spot/v1/en/) | 基于塞舌尔的加密货币交易所 | `apiKey` | Yes | Unknown |
 | [icy.tools](https://developers.icy.tools/) | 基于GraphQL的NFT API | `apiKey` | Yes | Unknown |
-| [IMBA Wallet](https://api-docs.imbawallet.com) | 多链加密钱包（USDT/TON/BTC）、虚拟 Visa/Mastercard 卡、全球 eSIM 与数字礼品卡 B2B API（Ed25519 签名及免费文档 MCP） | `apiKey` | Yes | Yes |
+| [IMBA Wallet](https://api-docs.imbawallet.com) | 多链加密钱包（USDT/TON/BTC）、虚拟 Visa/Mastercard 卡、全球 eSIM 与数字礼品卡 B2B API（Ed25519 签名鉴权，附文档 MCP） | `apiKey` | Yes | Yes |
 | [Indodax](https://github.com/btcid/indodax-official-api-docs) | 用印尼盾交易比特币和其他资产 | `apiKey` | Yes | Unknown |
 | [INFURA Ethereum](https://infura.io/product/ethereum) | 与以太坊主网和多个测试网交互 | `apiKey` | Yes | Yes |
 | [Kraken](https://docs.kraken.com/rest/) | 加密货币交易所 | `apiKey` | Yes | Unknown |
