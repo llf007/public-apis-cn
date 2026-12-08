@@ -1702,6 +1702,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Hirak Exchange Rates](https://rates.hirak.site/) | 162种货币和300种加密货币之间的汇率，每5分钟更新，准确，无限制 | `apiKey` | Yes | Unknown |
 | [Huobi](https://huobiapi.github.io/docs/spot/v1/en/) | 基于塞舌尔的加密货币交易所 | `apiKey` | Yes | Unknown |
 | [icy.tools](https://developers.icy.tools/) | 基于GraphQL的NFT API | `apiKey` | Yes | Unknown |
+| [IMBA Wallet](https://api-docs.imbawallet.com) | 多链加密钱包（USDT/TON/BTC）、虚拟 Visa/Mastercard 卡、全球 eSIM 与数字礼品卡 B2B API（Ed25519 签名及免费文档 MCP） | `apiKey` | Yes | Yes |
 | [Indodax](https://github.com/btcid/indodax-official-api-docs) | 用印尼盾交易比特币和其他资产 | `apiKey` | Yes | Unknown |
 | [INFURA Ethereum](https://infura.io/product/ethereum) | 与以太坊主网和多个测试网交互 | `apiKey` | Yes | Yes |
 | [Kraken](https://docs.kraken.com/rest/) | 加密货币交易所 | `apiKey` | Yes | Unknown |
