@@ -10,6 +10,7 @@
 - [公共 API 目录 🔥](#公共-api-目录-)
   - [目录](#目录)
     - [AI模型](#ai模型)
+    - [AI 中转聚合](#ai-中转聚合)
     - [天气](#天气)
     - [国内物流](#国内物流)
     - [国际物流](#国际物流)
@@ -98,15 +99,24 @@
 | [美团LongCat](https://longcat.chat) | 🆓+💰 美团公司开源的LongCat龙猫系列AI大模型 | `apiKey` | 是 |
 | [零一万物](https://platform.lingyiwanwu.com/) | 🆓+💰李开复投资的AI模型公司，小模型开源，大模型以API提供服务，现已转型Agent平台 | `apiKey` | 是 |
 | [孟子](https://www.langboat.com/) | 🆓+💰澜舟科技的孟子3-13B模型开源，已转型Agent平台 | `apiKey` | 是 |
-| [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | 是 |
-| [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | 是 |
-| [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥和一个余额可调用 GPT、Claude、Gemini、Grok 等模型；按 token 用量从余额扣费，另有几个免费模型；支持银行卡、SBP 或加密货币充值 | `apiKey` | 是 |
 
 
 <img width="1425" height="435" alt="image" src="https://github.com/user-attachments/assets/54c6a0a8-981b-42a7-a1e4-ff74edf3e829" />
 
 
 增加了模型智能程度、速度、成本，数据来源 artificialanalysis.ai 仅供参考。
+
+**[⬆ 返回目录](#目录)**
+
+### AI 中转聚合
+
+> ⚠️ 本板块均为开发者提交的第三方中转站，本目录仅作收录，未核验稳定性，充值请自行承担风险。
+
+API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
+|:---|:---|:---|:---|:---|
+| [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
+| [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
+| [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
 
 **[⬆ 返回目录](#目录)**
 
