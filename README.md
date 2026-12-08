@@ -793,6 +793,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Recreation Information Database](https://ridb.recreation.gov/) | 娱乐区域、联邦土地、历史遗迹、博物馆和其他美国景点/资源 | `apiKey` | Yes | Unknown |
 | [Scoop.it](http://www.scoop.it/dev) | 内容策展服务 | `apiKey` | No | Unknown |
 | [Socrata](https://dev.socrata.com/) | 访问世界各地政府、非营利组织和非政府组织的开放数据 | `OAuth` | Yes | Yes |
+| [Taro's Tarot Card Data](https://tarostarot.com/tarot-card-data) | 78张塔罗牌结构化开放数据与查询/抽牌 REST API（CC BY 4.0，含1909年公有领域牌面图） | No | Yes | Yes |
 | [Teleport](https://developers.teleport.org/) | 生活质量数据 | No | Yes | Unknown |
 | [Umeå Open Data](https://opendata.umea.se/api/) | 瑞典北部城市Umeå的开放数据 | No | Yes | Yes |
 | [Universities List](https://github.com/Hipo/university-domains-list) | 大学名称、国家和域名 | No | Yes | Unknown |
