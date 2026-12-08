@@ -583,6 +583,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [PhishStats](https://phishstats.info/) | 网络钓鱼数据库 | No | Yes | Unknown |
 | [Privacy.com](https://privacy.com/developer/docs) | 生成特定商家和一次性使用的信用卡号码，链接回您的银行 | `apiKey` | Yes | Unknown |
 | [Pulsedive](https://pulsedive.com/api/) | 实时扫描、搜索和收集威胁情报数据 | `apiKey` | Yes | Unknown |
+| [Scanify](https://scanify.to/developers) | 链接安全检查：跟踪重定向，检查域名注册时长、仿冒品牌的相似域名和证书，返回允许、复核或拦截的结论及原因 | `apiKey` | Yes | Yes |
 | [SecurityTrails](https://securitytrails.com/corp/apidocs) | 域名和IP相关信息，如当前和历史WHOIS和DNS记录 | `apiKey` | Yes | Unknown |
 | [Shodan](https://developer.shodan.io/) | 互联网连接设备的搜索引擎 | `apiKey` | Yes | Unknown |
 | [Spyse](https://spyse-dev.readme.io/reference/quick-start) | 访问所有互联网资产数据，构建强大的攻击面管理应用程序 | `apiKey` | Yes | Unknown |
