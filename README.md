@@ -117,6 +117,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
+| [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
 
 **[⬆ 返回目录](#目录)**
 
