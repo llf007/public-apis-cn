@@ -1729,7 +1729,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Nomics](https://nomics.com/docs/) | 历史和实时加密货币价格和市场数据 | `apiKey` | Yes | Yes |
 | [NovaDax](https://doc.novadax.com/en-US/#introduction) | NovaDAX API，用于访问所有市场数据、交易管理端点 | `apiKey` | Yes | Unknown |
 | [OKEx](https://www.okex.com/docs/) | 基于塞舌尔的加密货币交易所 | `apiKey` | Yes | Unknown |
-| [OursMeme](https://ours.meme/agent.md) | BNB Chain 测试网永续合约公开行情与非托管交易接口，支持 BTC、ETH、黄金盘口数据、0 手续费或低手续费模式建池及远程 MCP 调用 | No | Yes | Yes |
+| [OursMeme](https://ours.meme/) | BNB Chain 测试网永续合约与 meme 代币平台：BTC/ETH/XAU 等公开行情、持仓与排行榜查询免认证，提供 OpenAPI 与远程 MCP；交易需钱包签名申请的 API Key | No | Yes | Yes |
 | [Poloniex](https://docs.poloniex.com) | 基于美国的数字资产交易所 | `apiKey` | Yes | Unknown |
 | [Solana JSON RPC](https://docs.solana.com/developing/clients/jsonrpc-api) | 提供各种与Solana区块链交互的端点 | No | Yes | Unknown |
 | [Technical Analysis](https://technical-analysis-api.com) | 加密货币价格和技术分析 | `apiKey` | Yes | No |
