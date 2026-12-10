@@ -566,6 +566,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [BinaryEdge](https://docs.binaryedge.io/api-v2.html) | 提供对BinaryEdge 40fy扫描平台的访问 | `apiKey` | Yes | Yes |
 | [BitWarden](https://bitwarden.com/help/api/) | 最佳开源密码管理器 | `OAuth` | Yes | Unknown |
 | [Botd](https://github.com/fingerprintjs/botd) | Botd是一个用于JavaScript机器人检测的浏览器库 | `apiKey` | Yes | Yes |
+| [Breach House](https://breach.house/docs) | 搜索泄露站点上的勒索软件和数据泄露帖子，返回每条帖子的来源和发现日期 | `apiKey` | Yes | No |
 | [Bugcrowd](https://docs.bugcrowd.com/api/getting-started/) | Bugcrowd API，用于以编程方式交互和跟踪报告的问题 | `apiKey` | Yes | Unknown |
 | [Censys](https://search.censys.io/api) | 互联网连接主机和设备的搜索引擎 | `apiKey` | Yes | No |
 | [Classify](https://classify-web.herokuapp.com/#/api) | 加密和解密文本消息 | No | Yes | Yes |
@@ -583,6 +584,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [GreyNoise](https://docs.greynoise.io/reference/get_v3-community-ip) | 查询GreyNoise数据集中的IP并检索完整IP上下文数据的子集 | `apiKey` | Yes | Unknown |
 | [HackerOne](https://api.hackerone.com/) | 业界首个黑客API，帮助提高创意漏洞赏金猎人的工作效率 | `apiKey` | Yes | Unknown |
 | [Hashable](https://hashable.space/pages/api/) | 访问高级加密功能和方法的REST API | No | Yes | Yes |
+| [Have I Been Ransomed?](https://haveibeenransom.com/howapi) | 查询邮箱、电话、用户名或域名是否出现在勒索软件团伙的泄露数据、窃密木马日志或数据泄露中 | `apiKey` | Yes | No |
 | [HaveIBeenPwned](https://haveibeenpwned.com/API/v3) | 以前在数据泄露中暴露过的密码 | `apiKey` | Yes | Unknown |
 | [Intelligence X](https://github.com/IntelligenceX/SDK/blob/master/Intelligence%20X%20API.pdf) | 通过Intelligence X执行开源情报 | `apiKey` | Yes | Unknown |
 | [LoginRadius](https://www.loginradius.com/docs/) | 托管用户认证服务 | `apiKey` | Yes | Yes |
