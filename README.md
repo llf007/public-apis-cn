@@ -1254,6 +1254,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Tebex](https://docs.tebex.io/plugin/) | Tebex API，用于获取游戏购买信息 | `X-Mashape-Key` | Yes | No |
 | [TETR.IO](https://tetr.io/about/api/) | TETR.IO Tetra Channel API | No | Yes | Unknown |
 | [Tronald Dump](https://www.tronalddump.io/) | 唐纳德·特朗普说过的最蠢的话 | No | Yes | Unknown |
+| [TypeMatchup](https://www.typematchup.org/openapi.json) | 🆓 按名称或属性查询宝可梦，返回属性组合和世代信息 | No | Yes | No |
 | [Universalis](https://universalis.app/docs/index.html) | 最终幻想XIV市场板数据 | No | Yes | Yes |
 | [Valorant (non-official)](https://valorant-api.com) | 包含大多数Valorant游戏内物品、资产等的广泛API | No | Yes | Unknown |
 | [Warface (non-official)](https://api.wfstats.cf) | 官方API代理，具有更好的数据结构和更多功能 | No | Yes | No |
