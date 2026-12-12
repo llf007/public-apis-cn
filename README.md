@@ -119,8 +119,8 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
-| [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；新用户免费注册赠送人民币 1 元体验额度，可用于全站所有模型，之后按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算），公开全部模型单价 | `apiKey` | Yes | No |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
+| [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；新用户免费注册赠送人民币 1 元体验额度，可用于全站所有模型，之后按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算），公开全部模型单价 | `apiKey` | Yes | No |
 
 **[⬆ 返回目录](#目录)**
 
@@ -468,7 +468,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi) | NHL历史数据和统计 | No | Yes | Unknown |
 | [Oddsmagnet](https://data.oddsmagnet.com) | 来自多家英国博彩公司的赔率历史 | No | Yes | Yes |
 | [OpenLigaDB](https://www.openligadb.de) | 众包体育联赛结果 | No | Yes | Yes |
-| [ParlayAPI NBA 示例](https://parlay-api.com/docs#quickstart) | 🆓 无需密钥即可查询最多 5 场 NBA 比赛的主客队、计划开赛时间和独赢赔率 | No | Yes | Yes |
+| [ParlayAPI](https://parlay-api.com/docs#quickstart) | 🆓+💰 NBA 等赛事赔率聚合，公开示例免密钥（每小时 60 次、最多 5 场），付费可选全部赛事与更多博彩公司 | No | Yes | Yes |
 | [PinnFeed](https://pinnfeed.io/docs) | 🆓+💰 通过 REST 和 WebSocket 提供实时 Pinnacle 赔率，含去水（no-vig）公平赔率和收盘赔率历史 | `apiKey` | Yes | Yes |
 | [Premier League Standings ](https://rapidapi.com/heisenbug/api/premier-league-live-scores/) | 当前所有英超积分榜和统计 | `apiKey` | Yes | Unknown |
 | [Sport Data](https://sportdataapi.com) | 获取来自世界各地的体育数据 | `apiKey` | Yes | Unknown |
