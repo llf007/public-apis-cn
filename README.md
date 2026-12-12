@@ -1531,7 +1531,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Docker Hub](https://docs.docker.com/docker-hub/api/latest/) | 与Docker Hub交互 | `apiKey` | Yes | Yes |
 | [DomainDb Info](https://api.domainsdb.info/) | 域名搜索，查找包含特定单词/短语等的所有域名 | `apiKey` | Yes | Unknown |
 | [ExtendsClass JSON Storage](https://extendsclass.com/json-storage.html) | 简单的JSON存储API | No | Yes | Yes |
-| [Firecrawl](https://www.firecrawl.dev) | 🆓+💰 面向 AI 智能体的数据连接器，提供网页搜索、抓取和爬取 API，返回 Markdown 或结构化 JSON。免费版每月 1,000 积分，无需信用卡 | `apiKey` | Yes | Unknown |
+| [Firecrawl](https://www.firecrawl.dev) | 🆓+💰 面向 AI 智能体的数据连接器，提供网页搜索、抓取和爬取 API，返回 Markdown 或结构化 JSON；免费版每月 1,000 积分，无需信用卡 | `apiKey` | Yes | Yes |
 | [Free LLM API Hub](https://freellmapihub.com/) | 🆓 开放数据集（MIT），收录提供免费额度或试用额度的大模型 API 服务商，每条记录注明核实日期并链接服务商官方文档；提供无需认证的 JSON API、CSV 和 llms.txt | No | Yes | Yes |
 | [GeekFlare](https://apidocs.geekflare.com/docs/geekflare-api) | 为网站提供重要的测试和监控方法的大量功能 | `apiKey` | Yes | Unknown |
 | [Genderize.io](https://genderize.io) | 根据名字估算性别 | No | Yes | Yes |
