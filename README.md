@@ -1470,6 +1470,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Podio](https://developers.podio.com) | 文件共享和生产力 | `OAuth` | Yes | Unknown |
 | [PrexView](https://prexview.com) | 将XML或JSON数据转换为PDF、HTML或图像 | `apiKey` | Yes | Unknown |
 | [Restpack](https://restpack.io/) | 提供截图、HTML转PDF和内容提取API | `apiKey` | Yes | Unknown |
+| [Taskade](https://www.taskade.com/docs/rest) | 项目、AI智能体和自动化的工作区，REST API管理工作区、项目、任务和智能体，提供OpenAPI规范 | `OAuth` | Yes | No |
 | [Todoist](https://developer.todoist.com) | 待办事项列表 | `OAuth` | Yes | Unknown |
 | [Smart Image Enhancement API](https://apilayer.com/marketplace/image_enhancement-api) | 通过多种超分辨率算法为图像添加细节来执行图像放大 | `apiKey` | Yes | Unknown |
 | [Vector Express v2.0](https://vector.express) | 免费矢量文件转换API | No | Yes | No |
