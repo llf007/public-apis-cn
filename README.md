@@ -1580,6 +1580,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Logs.to](https://logs.to/) | 生成日志 | `apiKey` | Yes | Unknown |
 | [Lua Decompiler](https://lua-decompiler.ferib.dev/) | 在线Lua 5.1反编译器 | No | Yes | Yes |
 | [MAC address vendor lookup](https://macaddress.io/api) | 检索给定MAC地址或OUI的供应商详情和其他信息 | `apiKey` | Yes | Yes |
+| [MeetNewAI](https://meetnewai.com/zh/models) | 🆓 查询大模型的输入与输出价格、综合和编程评测分数，JSON 响应附数据来源与抓取时间 | No | Yes | Yes |
 | [Micro DB](https://m3o.com/db) | 简单数据库服务 | `apiKey` | Yes | Unknown |
 | [MicroENV](https://microenv.com/) | 开发者的假REST API | No | Yes | Unknown |
 | [Mocky](https://designer.mocky.io/) | 为REST API端点模拟用户定义的测试JSON | No | Yes | Yes |
