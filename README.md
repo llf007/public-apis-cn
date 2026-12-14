@@ -607,6 +607,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [UK Police](https://data.police.uk/docs/) | 英国警察数据 | No | Yes | Unknown |
 | [Virushee](https://api.virushee.com/) | Virushee文件/数据扫描 | No | Yes | Yes |
 | [VulDB](https://vuldb.com/?doc.api) | VulDB API允许对一个或多个项目发起查询以及交易机器人 | `apiKey` | Yes | Unknown |
+| [Webin Guardrail Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) | 🆓 <2ms 边缘 LLM 防火墙：提示词注入、隐形 Unicode 标签 (U+E0000)、38+ 密钥/PII 脱敏、SSRF 与 SQL 注入检测，免费预览无需密钥 | No | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
