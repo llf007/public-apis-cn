@@ -1504,6 +1504,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 ### 开发
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
+| [12happy](https://be.12hpy.com/docs/api) | 🆓+💰 网站正常运行监控与状态页 API：创建、暂停和查询 HTTP、关键词、Ping、TCP 监控，查看事件和可用率报告；免费套餐含 50 个监控（每 5 分钟检查）和 1 个 API 密钥，无需银行卡 | `apiKey` | Yes | Yes |
 | [24 Pull Requests](https://24pullrequests.com/api) | 促进12月开源协作的项目 | No | Yes | Yes |
 | [Screenshot](https://www.abstractapi.com/website-screenshot-api) | 以编程方式对任何网站进行截图 | `apiKey` | Yes | Yes |
 | [Agify.io](https://agify.io) | 根据名字估算年龄 | No | Yes | Yes |
