@@ -1742,6 +1742,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Poloniex](https://docs.poloniex.com) | 基于美国的数字资产交易所 | `apiKey` | Yes | Unknown |
 | [Solana JSON RPC](https://docs.solana.com/developing/clients/jsonrpc-api) | 提供各种与Solana区块链交互的端点 | No | Yes | Unknown |
 | [Technical Analysis](https://technical-analysis-api.com) | 加密货币价格和技术分析 | `apiKey` | Yes | No |
+| [TronixRent](https://tronix.rent/v1/dashboard) | 🆓 查询 TRON 能量与带宽套餐的 TRX 报价及预计燃烧量，仅供查询，实际租赁需付费 | No | Yes | No |
 | [VALR](https://docs.valr.com/) | 基于南非的加密货币交易所 | `apiKey` | Yes | Unknown |
 | [WorldCoinIndex](https://www.worldcoinindex.com/apiservice) | 加密货币价格 | `apiKey` | Yes | Unknown |
 | [XMRList](https://xmrlist.com/api) | 门罗币(XMR)商家目录API：商家列表、分类、评级和门罗经济统计 | No | Yes | Yes |
