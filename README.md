@@ -522,6 +522,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Reddit](https://www.reddit.com/dev/api) | 互联网首页 | `OAuth` | Yes | Unknown |
 | [Revolt](https://developers.revolt.chat/api/) | Revolt开源Discord替代品 | `apiKey` | Yes | Unknown |
 | [Saidit](https://www.saidit.net/dev/api) | 开源Reddit克隆 | `OAuth` | Yes | Unknown |
+| [SeedTopic](https://seedtopic.com/api-docs) | 💰 自助 Reddit 营销与版规预检 REST API（OpenAPI 3.1）：支持免费品牌诊断、发帖/多层评论/楼主原号回复、定时发布、48h–30天留存删帖退分与主帖曝光截图 | `apiKey` | Yes | No |
 | [Slack](https://api.slack.com/) | 团队即时通讯 | `OAuth` | Yes | Unknown |
 | [Social Fetch](https://www.socialfetch.dev/docs) | 💰 TikTok、Instagram、YouTube、X、Reddit、LinkedIn 等平台的公开资料、帖子、评论、字幕和搜索结果，以 JSON 返回，另有托管的 MCP 服务，注册送 100 免费积分 | `apiKey` | Yes | Yes |
 | [TamTam](https://dev.tamtam.chat/) | 与TamTam交互的Bot API | `apiKey` | Yes | Unknown |
