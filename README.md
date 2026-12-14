@@ -495,6 +495,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Ayrshare](https://www.ayrshare.com) | 社交媒体API，用于发布、获取分析和管理多个用户的社交媒体账户 | `apiKey` | Yes | Yes |
 | [aztro](https://aztro.sameerkumar.website/) | 昨天、今天和明天的每日星座运势 | No | Yes | Unknown |
 | [Blogger](https://developers.google.com/blogger/) | Blogger API允许客户端应用程序查看和更新Blogger内容 | `OAuth` | Yes | Unknown |
+| [BulkPublish](https://www.bulkpublish.com) | 💰 社交媒体排期与发布 API，可管理 15 个社交网络上的真实账号，支持定时发布与数据分析，并提供托管 MCP 服务器 | `apiKey` | Yes | Unknown |
 | [Cisco Spark](https://developer.ciscospark.com) | 团队协作软件 | `OAuth` | Yes | Unknown |
 | [Dangerous Discord Database](https://discord.riverside.rocks/docs/index.php) | 恶意Discord账户数据库 | `apiKey` | Yes | Unknown |
 | [Discord](https://discord.com/developers/docs/intro) | 为Discord创建机器人，将Discord集成到外部平台 | `OAuth` | Yes | Unknown |
