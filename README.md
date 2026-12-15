@@ -118,8 +118,8 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Atlas Cloud](https://www.atlascloud.ai) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 DeepSeek、Qwen、Kimi、GLM、GPT、Claude、Gemini 等文本模型，另有 Seedream、Seedance、Kling、Wan、Veo 等图像/视频生成接口（异步任务）；按量计费 | `apiKey` | Yes | Yes |
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
-| [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
+| [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
 | [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；新用户免费注册赠送人民币 1 元体验额度，可用于全站所有模型，之后按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算），公开全部模型单价 | `apiKey` | Yes | No |
 
@@ -1125,7 +1125,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [IP2Proxy](https://www.ip2location.com/web-service/ip2proxy) | 使用IP地址检测代理和VPN | `apiKey` | Yes | Unknown |
 | [ipapi.co](https://ipapi.co/api/#introduction) | 查找IP地址位置信息 | No | Yes | Yes |
 | [ipapi.com](https://ipapi.com/) | 实时地理定位和反向IP查询REST API | `apiKey` | Yes | Unknown |
-| [IPFly](https://ipfly.world/documentation) | 🆓 + 💰 根据 IPv4 或 IPv6 地址查询所在国家或地区、城市、时区和货币，支持批量查询 | `apiKey` | Yes | Yes |
+| [IPFly](https://ipfly.world/documentation) | 根据 IPv4 或 IPv6 地址查询所在国家或地区、城市、时区和货币，支持批量查询 | `apiKey` | Yes | Yes |
 | [IPGEO](https://api.techniknews.net/ipgeo/) | 无限免费IP地址API，提供有用信息 | No | Yes | Unknown |
 | [ipgeolocation](https://ipgeolocation.io/) | 每月30k次请求的免费计划的IP地理定位API | `apiKey` | Yes | Yes |
 | [IPInfoDB](https://www.ipinfodb.com/api) | 通过IP地址查找国家、地区、城市和时区的免费地理定位工具和API | `apiKey` | Yes | Unknown |
@@ -1508,7 +1508,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 ### 开发
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
-| [12happy](https://be.12hpy.com/docs/api) | 🆓+💰 网站正常运行监控与状态页 API：创建、暂停和查询 HTTP、关键词、Ping、TCP 监控，查看事件和可用率报告；免费套餐含 50 个监控（每 5 分钟检查）和 1 个 API 密钥，无需银行卡 | `apiKey` | Yes | Yes |
+| [12happy](https://be.12hpy.com/docs/api) | 🆓+💰 网站正常运行监控与状态页 API，支持 HTTP、关键词、Ping、TCP 监控与可用率报告，有免费套餐 | `apiKey` | Yes | Yes |
 | [24 Pull Requests](https://24pullrequests.com/api) | 促进12月开源协作的项目 | No | Yes | Yes |
 | [Screenshot](https://www.abstractapi.com/website-screenshot-api) | 以编程方式对任何网站进行截图 | `apiKey` | Yes | Yes |
 | [Agify.io](https://agify.io) | 根据名字估算年龄 | No | Yes | Yes |
@@ -1748,7 +1748,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Poloniex](https://docs.poloniex.com) | 基于美国的数字资产交易所 | `apiKey` | Yes | Unknown |
 | [Solana JSON RPC](https://docs.solana.com/developing/clients/jsonrpc-api) | 提供各种与Solana区块链交互的端点 | No | Yes | Unknown |
 | [Technical Analysis](https://technical-analysis-api.com) | 加密货币价格和技术分析 | `apiKey` | Yes | No |
-| [TronixRent](https://tronix.rent/v1/dashboard) | 🆓 查询 TRON 能量与带宽套餐的 TRX 报价及预计燃烧量，仅供查询，实际租赁需付费 | No | Yes | No |
+| [TronixRent](https://tronix.rent/tron-energy-api) | 查询 TRON 能量与带宽套餐的 TRX 报价及预计燃烧量，仅供查询，实际租赁需付费 | No | Yes | No |
 | [VALR](https://docs.valr.com/) | 基于南非的加密货币交易所 | `apiKey` | Yes | Unknown |
 | [WorldCoinIndex](https://www.worldcoinindex.com/apiservice) | 加密货币价格 | `apiKey` | Yes | Unknown |
 | [XMRList](https://xmrlist.com/api) | 门罗币(XMR)商家目录API：商家列表、分类、评级和门罗经济统计 | No | Yes | Yes |
