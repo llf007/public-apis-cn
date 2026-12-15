@@ -121,7 +121,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
 | [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
-| [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；新用户免费注册赠送人民币 1 元体验额度，可用于全站所有模型，之后按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算），公开全部模型单价 | `apiKey` | Yes | No |
+| [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算，1 美元额度起充），新注册不赠送额度，公开全部模型单价 | `apiKey` | Yes | No |
 
 **[⬆ 返回目录](#目录)**
 
