@@ -961,6 +961,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [COVID-ID](https://data.covid19.go.id/public/api/prov.json) | 印尼政府各省Covid数据 | No | Yes | Yes |
 | [Dataflow Kit COVID-19](https://covid-19.dataflowkit.com) | 每小时将COVID-19实时统计到网站 | No | Yes | Unknown |
 | [FoodData Central](https://fdc.nal.usda.gov/) | 标准参考国家营养数据库 | `apiKey` | Yes | Unknown |
+| [Health Vietnam](https://healthvietnam.com/zh/ai-agent) | WHO 亚太标准临床计算器（BMI、eGFR、HbA1c、FIB-4、血脂、血压）与 8 语言循证医学检索及免密钥 MCP | No | Yes | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | 关于美国健康保险市场的教育内容 | No | Yes | Unknown |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | 人道主义数据交换（HDX）是一个在危机和组织间共享数据的开放平台 | No | Yes | Unknown |
 | [Infermedica](https://developer.infermedica.com/docs/) | 基于NLP的症状检查器和用于从文本进行健康诊断的患者分诊API | `apiKey` | Yes | Yes |
