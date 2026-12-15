@@ -1122,6 +1122,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [IP2Proxy](https://www.ip2location.com/web-service/ip2proxy) | 使用IP地址检测代理和VPN | `apiKey` | Yes | Unknown |
 | [ipapi.co](https://ipapi.co/api/#introduction) | 查找IP地址位置信息 | No | Yes | Yes |
 | [ipapi.com](https://ipapi.com/) | 实时地理定位和反向IP查询REST API | `apiKey` | Yes | Unknown |
+| [IPFly](https://ipfly.world/documentation) | 🆓 + 💰 根据 IPv4 或 IPv6 地址查询所在国家或地区、城市、时区和货币，支持批量查询 | `apiKey` | Yes | Yes |
 | [IPGEO](https://api.techniknews.net/ipgeo/) | 无限免费IP地址API，提供有用信息 | No | Yes | Unknown |
 | [ipgeolocation](https://ipgeolocation.io/) | 每月30k次请求的免费计划的IP地理定位API | `apiKey` | Yes | Yes |
 | [IPInfoDB](https://www.ipinfodb.com/api) | 通过IP地址查找国家、地区、城市和时区的免费地理定位工具和API | `apiKey` | Yes | Unknown |
