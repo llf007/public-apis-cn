@@ -619,6 +619,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [arcsecond.io](https://api.arcsecond.io/) | 多个天文学数据源 | No | Yes | Unknown |
 | [arXiv](https://arxiv.org/help/api/user-manual) | 策划的研究共享平台：物理、数学、定量金融和经济学 | No | Yes | Unknown |
+| [CalculatorLib](https://calculatorlib.com/api/docs) | 🆓 搜索并运行 8000 多个计算器（金融、税务与工资、健康、数学、日期），67 类单位换算、分步数学求解和汇率查询；结果附代入数值的公式，计算器内容支持简体、繁体中文等 12 种语言。免费无需注册，可选 API token 提高限额 | No | Yes | No |
 | [CORE](https://core.ac.uk/services#api) | 访问世界上开放获取的研究论文 | `apiKey` | Yes | Unknown |
 | [GBIF](https://www.gbif.org/developer/summary) | 全球生物多样性信息设施 | No | Yes | Yes |
 | [iDigBio](https://github.com/idigbio/idigbio-search-api/wiki) | 访问来自世界各地组织的数百万博物馆标本 | No | Yes | Unknown |
