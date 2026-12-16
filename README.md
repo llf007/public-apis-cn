@@ -1857,6 +1857,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Tenders in Ukraine](https://tenders.guru/ua/api) | 获取乌克兰采购数据的JSON格式 | No | Yes | Unknown |
 | [Tomba email finder](https://tomba.io/api) | 用于B2B销售和电子邮件营销的电子邮件查找器和电子邮件验证器 | `apiKey` | Yes | Yes |
 | [Trello](https://developers.trello.com/) | 看板、列表和卡片，帮助您组织和优先处理项目 | `OAuth` | Yes | Unknown |
+| [Vaneform](https://vaneform.com/docs/api) | 🆓+💰 网站流量与域名情报 REST API：查询月访问量估算、流量来源、国家分布、批量流量对比与关键词数据（免费版每月 100 积分，无需信用卡；Pro $12/月或 $99/年，Bulk 流量包 $10/8k 域名起） | `apiKey` | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
