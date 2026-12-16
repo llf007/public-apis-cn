@@ -1471,6 +1471,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Mercury](https://mercury.postlight.com/web-parser/) | 网络解析器 | `apiKey` | Yes | Unknown |
 | [Monday](https://api.developer.monday.com/docs) | 以编程方式访问和更新monday.com账户中的数据 | `apiKey` | Yes | Unknown |
 | [Notion](https://developers.notion.com/docs/getting-started) | 与Notion集成 | `OAuth` | Yes | Unknown |
+| [Onyxcine PDF](https://onyxcine.com/pdf) | 🆓 + 💰 无服务器 HTML/Markdown/JSON 转 PDF 与 1200x630 OG 卡片 API（每月 50 次免费，支持 MCP 与 n8n） | `apiKey` | Yes | Yes |
 | [PandaDoc](https://developers.pandadoc.com) | DocGen和电子签名API | `apiKey` | Yes | No |
 | [Pocket](https://getpocket.com/developer/) | 书签服务 | `OAuth` | Yes | Unknown |
 | [Podio](https://developers.podio.com) | 文件共享和生产力 | `OAuth` | Yes | Unknown |
