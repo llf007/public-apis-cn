@@ -114,7 +114,7 @@
 
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
-| [Airouto](https://airouto.com) | 💰 GPT / Claude API 中转，一个兼容 OpenAI / Anthropic 的 API Key 接入 Claude Code、Codex、Cursor；倍率 GPT 限时 0.091x 起、Claude Kiro 0.65x，支付宝/微信充值 ¥20 得 $25 起，按量扣费 | `apiKey` | Yes | Unknown |
+| [Airouto](https://airouto.com) | 💰 GPT / Claude API 中转，一个兼容 OpenAI / Anthropic 的 API Key 接入 Claude Code、Codex、Cursor，按量从余额扣费，购买兑换码充值 | `apiKey` | Yes | Unknown |
 | [Atlara](https://atlara.ai) | 💰 本地优先的 AI 接口，一个兼容 OpenAI 的 API 密钥（`https://api.atlara.ai/v1`）可调用 DeepSeek、GLM、Qwen 等开源模型以及 Claude、GPT、Gemini；Atlara 桌面应用可在你自己的电脑上运行开源模型；按 token 用量从美元余额扣费，支持银行卡充值 | `apiKey` | Yes | Yes |
 | [Atlas Cloud](https://www.atlascloud.ai) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 DeepSeek、Qwen、Kimi、GLM、GPT、Claude、Gemini 等文本模型，另有 Seedream、Seedance、Kling、Wan、Veo 等图像/视频生成接口（异步任务）；按量计费 | `apiKey` | Yes | Yes |
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
@@ -620,7 +620,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [arcsecond.io](https://api.arcsecond.io/) | 多个天文学数据源 | No | Yes | Unknown |
 | [arXiv](https://arxiv.org/help/api/user-manual) | 策划的研究共享平台：物理、数学、定量金融和经济学 | No | Yes | Unknown |
-| [CalculatorLib](https://calculatorlib.com/api/docs) | 🆓 搜索并运行 8000 多个计算器（金融、税务与工资、健康、数学、日期），67 类单位换算、分步数学求解和汇率查询；结果附代入数值的公式，计算器内容支持简体、繁体中文等 12 种语言。免费无需注册，可选 API token 提高限额 | No | Yes | No |
+| [CalculatorLib](https://calculatorlib.com/api/docs) | 搜索并运行 8000 多个计算器（金融、税务与工资、健康、数学、日期），67 类单位换算、分步数学求解和汇率查询，支持简体、繁体中文等 12 种语言，免费无需注册，可选 API token 提高限额 | No | Yes | No |
 | [CORE](https://core.ac.uk/services#api) | 访问世界上开放获取的研究论文 | `apiKey` | Yes | Unknown |
 | [GBIF](https://www.gbif.org/developer/summary) | 全球生物多样性信息设施 | No | Yes | Yes |
 | [iDigBio](https://github.com/idigbio/idigbio-search-api/wiki) | 访问来自世界各地组织的数百万博物馆标本 | No | Yes | Unknown |
@@ -1472,7 +1472,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Mercury](https://mercury.postlight.com/web-parser/) | 网络解析器 | `apiKey` | Yes | Unknown |
 | [Monday](https://api.developer.monday.com/docs) | 以编程方式访问和更新monday.com账户中的数据 | `apiKey` | Yes | Unknown |
 | [Notion](https://developers.notion.com/docs/getting-started) | 与Notion集成 | `OAuth` | Yes | Unknown |
-| [Onyxcine PDF](https://onyxcine.com/pdf) | 🆓 + 💰 无服务器 HTML/Markdown/JSON 转 PDF 与 1200x630 OG 卡片 API（每月 50 次免费，支持 MCP 与 n8n） | `apiKey` | Yes | Yes |
+| [Onyxcine PDF](https://onyxcine.com/pdf) | 无服务器 HTML/Markdown/JSON 转 PDF 与 1200x630 OG 卡片 API，有免费套餐，支持 MCP 与 n8n | `apiKey` | Yes | Yes |
 | [PandaDoc](https://developers.pandadoc.com) | DocGen和电子签名API | `apiKey` | Yes | No |
 | [Pocket](https://getpocket.com/developer/) | 书签服务 | `OAuth` | Yes | Unknown |
 | [Podio](https://developers.podio.com) | 文件共享和生产力 | `OAuth` | Yes | Unknown |
@@ -1725,7 +1725,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [CryptoMarket](https://api.exchange.cryptomkt.com/) | 加密货币交易平台 | `apiKey` | Yes | Yes |
 | [Cryptonator](https://www.cryptonator.com/api/) | 加密货币交易所汇率 | No | Yes | Unknown |
 | [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | 实时以太坊巨鲸钱包追踪 — 20,000+钱包，DEX交易买卖分类，净流量分析，信念评分 | `apiKey` | Yes | Yes |
-| [DexPaprika](https://docs.dexpaprika.com) | 🆓+💰 链上 DEX 数据：30 多条链的流动性池、代币价格、交易和 OHLCV，另有 SSE 价格推送；免费额度无需 API Key，另有付费套餐 | No | Yes | No |
+| [DexPaprika](https://docs.dexpaprika.com) | 链上 DEX 数据：30 多条链的流动性池、代币价格、交易和 OHLCV，另有 SSE 价格推送；免费额度无需 API Key，另有付费套餐 | No | Yes | No |
 | [dYdX](https://docs.dydx.exchange/) | 去中心化加密货币交易所 | `apiKey` | Yes | Unknown |
 | [Ethplorer](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) | 以太坊代币、余额、地址、交易历史、合约和自定义结构 | `apiKey` | Yes | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | 基于英国的加密货币交易所 | `apiKey` | Yes | Unknown |
@@ -1829,7 +1829,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [Apache Superset](https://superset.apache.org/docs/api) | 管理Superset上的BI仪表板和数据源的API | `apiKey` | Yes | Yes |
-| [Autotouch AI](https://www.autotouch.ai/docs/api) | 💰 AI 销售触达与客户开发 REST API：管理线索与公司数据、研究表（Research Tables）、邮箱与手机号信息补全、多渠道跟进序列和 Webhook 事件，另提供托管 MCP 服务；付费平台（注册含 50 免费额度） | `apiKey` | Yes | Unknown |
+| [Autotouch AI](https://www.autotouch.ai/docs/api) | 💰 AI 销售触达与客户开发 REST API：管理线索与公司数据、研究表（Research Tables）、邮箱与手机号信息补全、多渠道跟进序列和 Webhook 事件，另提供托管 MCP 服务 | `apiKey` | Yes | Unknown |
 | [Charity Search](http://charityapi.orghunter.com/) | 非营利慈善数据 | `apiKey` | No | Unknown |
 | [Clearbit Logo](https://clearbit.com/docs#logo-api) | 搜索公司标志并将其嵌入您的项目中 | `apiKey` | Yes | Unknown |
 | [CoworkingView](https://coworkingview.com/en/api) | 德国、西班牙、英国、荷兰和阿联酋的联合办公空间与私人办公室搜索，含运营商公布的价格和各城市市场价，免密钥 | No | Yes | No |
@@ -1859,7 +1859,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Tenders in Ukraine](https://tenders.guru/ua/api) | 获取乌克兰采购数据的JSON格式 | No | Yes | Unknown |
 | [Tomba email finder](https://tomba.io/api) | 用于B2B销售和电子邮件营销的电子邮件查找器和电子邮件验证器 | `apiKey` | Yes | Yes |
 | [Trello](https://developers.trello.com/) | 看板、列表和卡片，帮助您组织和优先处理项目 | `OAuth` | Yes | Unknown |
-| [Vaneform](https://vaneform.com/docs/api) | 🆓+💰 网站流量与域名情报 REST API：查询月访问量估算、流量来源、国家分布、批量流量对比与关键词数据（免费版每月 100 积分，无需信用卡；Pro $12/月或 $99/年，Bulk 流量包 $10/8k 域名起） | `apiKey` | Yes | Yes |
+| [Vaneform](https://vaneform.com/docs/api) | 🆓+💰 网站流量与域名情报 REST API：查询月访问量估算、流量来源、国家分布、批量流量对比、RDAP/WHOIS 与关键词数据，有免费套餐，另提供托管 MCP | `apiKey` | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
