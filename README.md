@@ -114,6 +114,7 @@
 
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
+| [Airouto](https://airouto.com) | 💰 GPT / Claude API 中转，一个兼容 OpenAI / Anthropic 的 API Key 接入 Claude Code、Codex、Cursor；倍率 GPT 限时 0.091x 起、Claude Kiro 0.65x，支付宝/微信充值 ¥20 得 $25 起，按量扣费 | `apiKey` | Yes | Unknown |
 | [Atlara](https://atlara.ai) | 💰 本地优先的 AI 接口，一个兼容 OpenAI 的 API 密钥（`https://api.atlara.ai/v1`）可调用 DeepSeek、GLM、Qwen 等开源模型以及 Claude、GPT、Gemini；Atlara 桌面应用可在你自己的电脑上运行开源模型；按 token 用量从美元余额扣费，支持银行卡充值 | `apiKey` | Yes | Yes |
 | [Atlas Cloud](https://www.atlascloud.ai) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 DeepSeek、Qwen、Kimi、GLM、GPT、Claude、Gemini 等文本模型，另有 Seedream、Seedance、Kling、Wan、Veo 等图像/视频生成接口（异步任务）；按量计费 | `apiKey` | Yes | Yes |
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
