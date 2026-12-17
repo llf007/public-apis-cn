@@ -538,6 +538,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Twitch](https://dev.twitch.tv/docs) | 游戏流媒体API | `OAuth` | Yes | Unknown |
 | [Twitter](https://developer.twitter.com/en/docs) | 读写Twitter数据 | `OAuth` | Yes | No |
 | [SocialData API](https://socialdata.tools) | 读Twitter数据 | `apiKey` | 是 | 否 |
+| [XFeedAPI](https://xfeedapi.com/zh/docs) | 💰 只读查询 X（Twitter）公开数据，支持按关键词和时间范围搜索推文、读取用户时间线及按 ID 批量查询推文。提供托管 MCP，按量计费，可限期免费试用 | `apiKey` | Yes | Yes |
 | [Xquik](https://docs.xquik.com/api-reference/overview) | + X(Twitter) 数据 API，用于推文搜索、资料页推文、粉丝导出、媒体下载、发帖、监控和 Webhooks | `apiKey` | Yes | Unknown |
 | [vk](https://vk.com/dev/sites) | 读写vk数据 | `OAuth` | Yes | Unknown |
 
