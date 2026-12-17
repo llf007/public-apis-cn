@@ -405,6 +405,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Google Cloud Natural](https://cloud.google.com/natural-language/docs/) | 自然语言理解技术，包括情感、实体和句法分析 | `apiKey` | Yes | Unknown |
 | [Hirak OCR](https://ocr.hirak.site/) | 图像转文本 - 来自图像的文字识别，支持100多种语言，准确，无限请求 | `apiKey` | Yes | Unknown |
 | [Hirak Translation](https://translate.hirak.site/) | 在21种最常用语言之间翻译，准确，无限请求 | `apiKey` | Yes | Unknown |
+| [Korean Romanize](https://korean-romanize.pages.dev/) | 将韩文（谚文）文本转换为韩语罗马字（2000 年国语罗马字标记法），`POST /` 发送 `{"task":"서울"}` 即返回 JSON，无需密钥 | No | Yes | No |
 | [Lecto Translation](https://rapidapi.com/lecto-lecto-default/api/lecto-translation/) | 具有免费套餐和合理价格的翻译API | `apiKey` | Yes | Yes |
 | [LibreTranslate](https://libretranslate.com/docs) | 拥有17种可用语言的翻译工具 | No | Yes | Unknown |
 | [Semantria](https://semantria.readme.io/docs) | 具有情感分析、分类和命名实体提取的文本分析 | `OAuth` | Yes | Unknown |
