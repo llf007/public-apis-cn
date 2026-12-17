@@ -124,7 +124,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
 | [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算，1 美元额度起充），新注册不赠送额度，公开全部模型单价 | `apiKey` | Yes | No |
-| [脉高 mindGo](https://www.mindgoai.com/help/) | 🆓+💰 AI 智能体平台的模型 API 聚合：一个兼容 OpenAI 的 API 密钥（`https://api.mindgoai.com/v1`）可调用国内外多家模型，可接 Cherry Studio、Codex、Claude Code（经 CC Switch）；桌面智能体免费，API 按量计费、企业渠道价，注册有免费体验额度（模型与价格以官网帮助页为准） | `apiKey` | Yes | No |
+| [脉高 mindGo](https://www.mindgoai.com/help/) | 🆓+💰 区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」质量雷达、科研工作流与成果网盘的 AI 智能体平及其的模型 API 聚合：一个兼容 OpenAI 的 API 密钥（`https://api.mindgoai.com/v1`）可调用国内外多家模型，可接 Cherry Studio、Codex、Claude Code（经 CC Switch）；桌面智能体免费，API 按量计费、企业渠道价，注册有免费体验额度（模型与价格以官网帮助页为准） | `apiKey` | Yes | No |
 
 **[⬆ 返回目录](#目录)**
 
