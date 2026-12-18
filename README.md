@@ -234,6 +234,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [IMDbOT](https://github.com/SpEcHiDe/IMDbOT) | 非官方的IMDb电影/系列信息 | No | Yes | Yes |
 | [JSON2Video](https://json2video.com) | 以编程方式创建和编辑视频：水印、调整大小、幻灯片、语音、文字动画 | `apiKey` | Yes | No |
 | [Lucifer Quotes](https://github.com/shadowoff09/lucifer-quotes) | 返回路西法语录 | No | Yes | Unknown |
+| [Magic Hour](https://docs.magichour.ai/) | 💰 AI 视频、图像与音频生成及编辑 API（支持文生视频、图生视频、口型同步、换脸、AI 语音等），提供官方 Python/Node/Go/Rust SDK 与托管 MCP 服务器；按积分计费，免费注册含试用积分 | `apiKey` | Yes | Unknown |
 | [MCU Countdown](https://github.com/DiljotSG/MCU-Countdown) | 下一个MCU电影倒计时 | No | Yes | Yes |
 | [Motivational Quotes](https://nodejs-quoteapp.herokuapp.com/) | 随机励志语录 | No | Yes | Unknown |
 | [Movie Quote](https://github.com/F4R4N/movie-quote/) | 随机电影和剧集语录 | No | Yes | Yes |
