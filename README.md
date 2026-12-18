@@ -1518,6 +1518,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [12happy](https://be.12hpy.com/docs/api) | 🆓+💰 网站正常运行监控与状态页 API，支持 HTTP、关键词、Ping、TCP 监控与可用率报告，有免费套餐 | `apiKey` | Yes | Yes |
 | [24 Pull Requests](https://24pullrequests.com/api) | 促进12月开源协作的项目 | No | Yes | Yes |
+| [A7s Analytics (A7s.ai)](https://a7s.ai/zh/docs/api) | 🆓+💰 隐私优先的网站流量、AI 爬虫与收入分析只读 HTTP Stats API（另提供远程 MCP 端点）；永久免费层无需信用卡，含 5 站点、每月 10 万人类 PV 与 100 次 API/MCP 查询，付费版支持更高额度与支付收入归因 | `apiKey` | Yes | No |
 | [Screenshot](https://www.abstractapi.com/website-screenshot-api) | 以编程方式对任何网站进行截图 | `apiKey` | Yes | Yes |
 | [Agify.io](https://agify.io) | 根据名字估算年龄 | No | Yes | Yes |
 | [API Grátis](https://apigratis.com.br/) | 多种服务和公共API | No | Yes | Unknown |
