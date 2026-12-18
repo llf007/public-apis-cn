@@ -807,6 +807,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OpenCorporates](http://api.opencorporates.com/documentation/API-Reference) | 多个国家的公司和董事数据 | `apiKey` | Yes | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | 关于国际制裁、犯罪和政治暴露人物的数据 | No | Yes | Yes |
 | [PeakMetrics](https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news) | 新闻文章和公共数据集 | `apiKey` | Yes | Unknown |
+| [Points & Stays Travel Fine-Print](https://pointsandstays.com/data/) | 🆓 免费免认证 CC BY 4.0 旅行细则开放数据 API（航司行李费、酒店积分免度假费、旅游税与积分转点优惠），提供 JSON/CSV、OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | 娱乐区域、联邦土地、历史遗迹、博物馆和其他美国景点/资源 | `apiKey` | Yes | Unknown |
 | [Scoop.it](http://www.scoop.it/dev) | 内容策展服务 | `apiKey` | No | Unknown |
 | [Socrata](https://dev.socrata.com/) | 访问世界各地政府、非营利组织和非政府组织的开放数据 | `OAuth` | Yes | Yes |
