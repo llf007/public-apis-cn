@@ -1705,6 +1705,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [BitcoinCharts](https://bitcoincharts.com/about/exchanges/) | 与比特币网络相关的财务和技术数据 | No | Yes | Unknown |
 | [Bitfinex](https://docs.bitfinex.com/docs) | 加密货币交易平台 | `apiKey` | Yes | Unknown |
 | [Bitmex](https://www.bitmex.com/app/apiOverview) | 基于香港的实时加密货币衍生品交易平台 | `apiKey` | Yes | Unknown |
+| [Bitpont](https://www.bitpont.com/developers/api-reference/) | 🆓 从服务端查询 Solana 代币兑换报价、最低到账数量和手续费，有频率限制 | No | Yes | No |
 | [Bittrex](https://bittrex.github.io/api/v3) | 下一代加密货币交易平台 | `apiKey` | Yes | Unknown |
 | [Block](https://block.io/docs/basic) | 比特币支付、钱包和交易数据 | `apiKey` | Yes | Unknown |
 | [Blockchain](https://www.blockchain.com/api) | 比特币支付、钱包和交易数据 | `apiKey` | Yes | Unknown |
