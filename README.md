@@ -1629,6 +1629,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [scrapestack](https://scrapestack.com/) | 实时、可扩展的代理和网络抓取REST API | `apiKey` | Yes | Unknown |
 | [ScrapingAnt](https://scrapingant.com) | 带有简单API的无头Chrome抓取 | `apiKey` | Yes | Unknown |
 | [ScrapingDog](https://www.scrapingdog.com/) | 用于网络抓取的代理API | `apiKey` | Yes | Unknown |
+| [ScrapingRabbit](https://scrapingrabbit.com/apis) | 🆓+💰 现成的网页抓取 API，一次 GET 请求即可获取 YouTube、TikTok、Instagram、Amazon、Google 搜索和地图等数据的 JSON；注册送 1,000 积分，无需信用卡，失败请求不扣费 | `apiKey` | Yes | No |
 | [ScreenshotAPI.net](https://screenshotapi.net/) | 创建像素级精确的网站截图 | `apiKey` | Yes | Yes |
 | [Serialif Color](https://color.serialif.com/) | 颜色转换、互补色、灰度和对比文本 | No | Yes | No |
 | [serpstack](https://serpstack.com/) | 实时准确的谷歌搜索结果API | `apiKey` | Yes | Yes |
