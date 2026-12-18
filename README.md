@@ -120,12 +120,12 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [iAgent](https://ai.iagent.dev/) | 💰 GPT / Claude API 中转，支持 Codex 和 Claude Code，可通过 CC Switch 导入配置，按模型、分组和用量计费，可逐笔查询扣费 | `apiKey` | Yes | Unknown |
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
-| [MixAI](https://imixai.xyz/) | 💰 通过 OpenAI 兼容接口调用 GPT、Claude 和 Gemini，另提供图像生成接口，按模型、分组和用量计费 | `apiKey` | Yes | Unknown |
+| [MixAI](https://imixai.xyz/) | 💰 通过 OpenAI 兼容接口调用 GPT、Claude 和 Gemini，另提供图像生成接口，按模型、分组和用量计费 | `apiKey` | Yes | Yes |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
 | [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
 | [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算，1 美元额度起充），新注册不赠送额度，公开全部模型单价 | `apiKey` | Yes | No |
-| [脉高 mindGo](https://www.mindgoai.com/help/) | 🆓+💰 区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」质量雷达、科研工作流与成果网盘的 AI 智能体平台及其模型 API 聚合：一个兼容 OpenAI 的 API 密钥（`https://api.mindgoai.com/v1`）可调用国内外多家模型，可接 Cherry Studio、Codex、Claude Code（经 CC Switch）；桌面智能体免费，API 按量计费、企业渠道价，注册有免费体验额度（模型与价格以官网帮助页为准） | `apiKey` | Yes | No |
+| [脉高 mindGo](https://www.mindgoai.com/help/) | 🆓+💰 AI 智能体平台提供的模型聚合 API，一个兼容 OpenAI 与 Anthropic 的密钥可调用国内外多家模型，可接 Cherry Studio、Codex、Claude Code 等客户端；桌面智能体免费，API 按量计费，注册赠送体验额度 | `apiKey` | Yes | No |
 
 **[⬆ 返回目录](#目录)**
 
@@ -234,7 +234,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [IMDbOT](https://github.com/SpEcHiDe/IMDbOT) | 非官方的IMDb电影/系列信息 | No | Yes | Yes |
 | [JSON2Video](https://json2video.com) | 以编程方式创建和编辑视频：水印、调整大小、幻灯片、语音、文字动画 | `apiKey` | Yes | No |
 | [Lucifer Quotes](https://github.com/shadowoff09/lucifer-quotes) | 返回路西法语录 | No | Yes | Unknown |
-| [Magic Hour](https://docs.magichour.ai/) | 💰 AI 视频、图像与音频生成及编辑 API（支持文生视频、图生视频、口型同步、换脸、AI 语音等），提供官方 Python/Node/Go/Rust SDK 与托管 MCP 服务器；按积分计费，免费注册含试用积分 | `apiKey` | Yes | Unknown |
+| [Magic Hour](https://docs.magichour.ai/) | 💰 AI 视频、图像与音频生成及编辑 API，支持文生视频、图生视频、口型同步、换脸与 AI 语音，提供 Python/Node/Go/Rust SDK；按积分计费 | `apiKey` | Yes | Unknown |
 | [MCU Countdown](https://github.com/DiljotSG/MCU-Countdown) | 下一个MCU电影倒计时 | No | Yes | Yes |
 | [Motivational Quotes](https://nodejs-quoteapp.herokuapp.com/) | 随机励志语录 | No | Yes | Unknown |
 | [Movie Quote](https://github.com/F4R4N/movie-quote/) | 随机电影和剧集语录 | No | Yes | Yes |
@@ -408,7 +408,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Google Cloud Natural](https://cloud.google.com/natural-language/docs/) | 自然语言理解技术，包括情感、实体和句法分析 | `apiKey` | Yes | Unknown |
 | [Hirak OCR](https://ocr.hirak.site/) | 图像转文本 - 来自图像的文字识别，支持100多种语言，准确，无限请求 | `apiKey` | Yes | Unknown |
 | [Hirak Translation](https://translate.hirak.site/) | 在21种最常用语言之间翻译，准确，无限请求 | `apiKey` | Yes | Unknown |
-| [Korean Romanize](https://korean-romanize.pages.dev/) | 将韩文（谚文）文本转换为韩语罗马字（2000 年国语罗马字标记法），`POST /` 发送 `{"task":"서울"}` 即返回 JSON，无需密钥 | No | Yes | No |
+| [Korean Romanize](https://korean-romanize.pages.dev/) | 将韩文（谚文）文本转换为韩语罗马字（2000 年国语罗马字标记法），免费、无需密钥，另有 MCP 接口 | No | Yes | No |
 | [Lecto Translation](https://rapidapi.com/lecto-lecto-default/api/lecto-translation/) | 具有免费套餐和合理价格的翻译API | `apiKey` | Yes | Yes |
 | [LibreTranslate](https://libretranslate.com/docs) | 拥有17种可用语言的翻译工具 | No | Yes | Unknown |
 | [Semantria](https://semantria.readme.io/docs) | 具有情感分析、分类和命名实体提取的文本分析 | `OAuth` | Yes | Unknown |
@@ -1519,7 +1519,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [12happy](https://be.12hpy.com/docs/api) | 🆓+💰 网站正常运行监控与状态页 API，支持 HTTP、关键词、Ping、TCP 监控与可用率报告，有免费套餐 | `apiKey` | Yes | Yes |
 | [24 Pull Requests](https://24pullrequests.com/api) | 促进12月开源协作的项目 | No | Yes | Yes |
-| [A7s Analytics (A7s.ai)](https://a7s.ai/zh/docs/api) | 🆓+💰 隐私优先的网站流量、AI 爬虫与收入分析只读 HTTP Stats API（另提供远程 MCP 端点）；永久免费层无需信用卡，含 5 站点、每月 10 万人类 PV 与 100 次 API/MCP 查询，付费版支持更高额度与支付收入归因 | `apiKey` | Yes | No |
+| [A7s Analytics (A7s.ai)](https://a7s.ai/zh/docs/api) | 🆓+💰 隐私优先的网站流量、AI 爬虫与收入分析只读 HTTP Stats API（另提供远程 MCP 端点），永久免费层含有限站点与月度查询额度，付费版提供更高额度与支付收入归因 | `apiKey` | Yes | No |
 | [Screenshot](https://www.abstractapi.com/website-screenshot-api) | 以编程方式对任何网站进行截图 | `apiKey` | Yes | Yes |
 | [Agify.io](https://agify.io) | 根据名字估算年龄 | No | Yes | Yes |
 | [API Grátis](https://apigratis.com.br/) | 多种服务和公共API | No | Yes | Unknown |
@@ -1631,7 +1631,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [scrapestack](https://scrapestack.com/) | 实时、可扩展的代理和网络抓取REST API | `apiKey` | Yes | Unknown |
 | [ScrapingAnt](https://scrapingant.com) | 带有简单API的无头Chrome抓取 | `apiKey` | Yes | Unknown |
 | [ScrapingDog](https://www.scrapingdog.com/) | 用于网络抓取的代理API | `apiKey` | Yes | Unknown |
-| [ScrapingRabbit](https://scrapingrabbit.com/apis) | 🆓+💰 现成的网页抓取 API，一次 GET 请求即可获取 YouTube、TikTok、Instagram、Amazon、Google 搜索和地图等数据的 JSON；注册送 1,000 积分，无需信用卡，失败请求不扣费 | `apiKey` | Yes | No |
+| [ScrapingRabbit](https://scrapingrabbit.com/apis) | 🆓+💰 现成的网页抓取 API，一次 GET 请求即可获取 YouTube、TikTok、Instagram、Amazon、Google 搜索和地图等数据的 JSON；注册送 1,000 积分，失败的请求不扣费 | `apiKey` | Yes | No |
 | [ScreenshotAPI.net](https://screenshotapi.net/) | 创建像素级精确的网站截图 | `apiKey` | Yes | Yes |
 | [Serialif Color](https://color.serialif.com/) | 颜色转换、互补色、灰度和对比文本 | No | Yes | No |
 | [serpstack](https://serpstack.com/) | 实时准确的谷歌搜索结果API | `apiKey` | Yes | Yes |
