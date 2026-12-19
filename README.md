@@ -1738,6 +1738,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Cryptonator](https://www.cryptonator.com/api/) | 加密货币交易所汇率 | No | Yes | Unknown |
 | [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | 实时以太坊巨鲸钱包追踪 — 20,000+钱包，DEX交易买卖分类，净流量分析，信念评分 | `apiKey` | Yes | Yes |
 | [DexPaprika](https://docs.dexpaprika.com) | 链上 DEX 数据：30 多条链的流动性池、代币价格、交易和 OHLCV，另有 SSE 价格推送；免费额度无需 API Key，另有付费套餐 | No | Yes | No |
+| [DexTrading Story API](https://dextrading.com/zh-sg/developers) | 🆓 币种“背后的故事”JSON：叙事题材、上涨原因及新闻来源、日期记录，覆盖 Solana、BNB Chain、Base、以太坊等链，支持 25 种语言；无需 API Key，注册网站并在页面放置 DexTrading 链接即可免费调用 | No | Yes | Yes |
 | [dYdX](https://docs.dydx.exchange/) | 去中心化加密货币交易所 | `apiKey` | Yes | Unknown |
 | [Ethplorer](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) | 以太坊代币、余额、地址、交易历史、合约和自定义结构 | `apiKey` | Yes | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | 基于英国的加密货币交易所 | `apiKey` | Yes | Unknown |
