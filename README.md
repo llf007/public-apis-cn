@@ -808,6 +808,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [openAFRICA](https://africaopendata.org/) | 非洲开放数据的大型数据集存储库 | No | Yes | Unknown |
 | [OpenCorporates](http://api.opencorporates.com/documentation/API-Reference) | 多个国家的公司和董事数据 | `apiKey` | Yes | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | 关于国际制裁、犯罪和政治暴露人物的数据 | No | Yes | Yes |
+| [ParcelPermit](https://parcelpermit.com/docs) | 美国 20 大都会区市政建筑许可与承包商申报历史查询 API，免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | No |
 | [PeakMetrics](https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news) | 新闻文章和公共数据集 | `apiKey` | Yes | Unknown |
 | [Points & Stays Travel Fine-Print](https://pointsandstays.com/data/) | 🆓 免费免认证 CC BY 4.0 旅行细则开放数据 API（航司行李费、酒店积分免度假费、旅游税与积分转点优惠），提供 JSON/CSV、OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | 娱乐区域、联邦土地、历史遗迹、博物馆和其他美国景点/资源 | `apiKey` | Yes | Unknown |
