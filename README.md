@@ -121,10 +121,10 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
 | [MixAI](https://imixai.xyz/) | 💰 通过 OpenAI 兼容接口调用 GPT、Claude 和 Gemini，另提供图像生成接口，按模型、分组和用量计费 | `apiKey` | Yes | Yes |
-| [NiceAI](https://niceai.dev) | 💰 AI 接口聚合，一个兼容 OpenAI 与 Anthropic 的 API 密钥（`https://api.niceai.dev/v1`）可调用 Claude、GPT、Gemini 等模型，支持 Claude Code、Codex、Gemini CLI 等客户端；按量计费 | `apiKey` | Yes | No |
+| [NiceAI](https://niceai.dev) | 💰 AI 接口聚合，一个兼容 OpenAI 与 Anthropic 的 API 密钥可调用 Claude、GPT、Gemini 等模型，支持 Claude Code、Codex、Gemini CLI 等客户端；按量计费 | `apiKey` | Yes | No |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
 | [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
-| [QCode.cc](https://qcode.cc) | 💰 独立 API 服务：一个 API 密钥同时支持 Anthropic Messages、OpenAI（Chat Completions / Responses）和 Google Gemini 协议，可用于 Claude Code、Codex CLI、Cursor、Cline 等工具，可调用 Claude、GPT、Gemini、GLM、Kimi、DeepSeek、Qwen 等模型；个人套餐 ¥63/月起，按量包 ¥26 起（7 天有效） | `apiKey` | Yes | Yes |
+| [QCode.cc](https://qcode.cc) | 💰 面向 Claude Code、Codex CLI、Cursor 等 AI 编程工具的独立 API 服务：一个 API 密钥同时支持 Anthropic Messages、OpenAI（Chat Completions / Responses）和 Google Gemini 协议，可调用 Claude、GPT、Gemini、GLM、Kimi、DeepSeek、Qwen 等模型；有包月套餐与按量包 | `apiKey` | Yes | Yes |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
 | [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算，1 美元额度起充），新注册不赠送额度，公开全部模型单价 | `apiKey` | Yes | No |
 | [脉高 mindGo](https://www.mindgoai.com/help/) | 🆓+💰 AI 智能体平台提供的模型聚合 API，一个兼容 OpenAI 与 Anthropic 的密钥可调用国内外多家模型，可接 Cherry Studio、Codex、Claude Code 等客户端；桌面智能体免费，API 按量计费，注册赠送体验额度 | `apiKey` | Yes | No |
@@ -1708,7 +1708,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [BitcoinCharts](https://bitcoincharts.com/about/exchanges/) | 与比特币网络相关的财务和技术数据 | No | Yes | Unknown |
 | [Bitfinex](https://docs.bitfinex.com/docs) | 加密货币交易平台 | `apiKey` | Yes | Unknown |
 | [Bitmex](https://www.bitmex.com/app/apiOverview) | 基于香港的实时加密货币衍生品交易平台 | `apiKey` | Yes | Unknown |
-| [Bitpont](https://www.bitpont.com/developers/api-reference/) | 🆓 从服务端查询 Solana 代币兑换报价、最低到账数量和手续费，有频率限制 | No | Yes | No |
+| [Bitpont](https://www.bitpont.com/developers/api-reference/) | 从服务端查询 Solana 代币兑换报价、最低到账数量和手续费，有频率限制 | No | Yes | No |
 | [Bittrex](https://bittrex.github.io/api/v3) | 下一代加密货币交易平台 | `apiKey` | Yes | Unknown |
 | [Block](https://block.io/docs/basic) | 比特币支付、钱包和交易数据 | `apiKey` | Yes | Unknown |
 | [Blockchain](https://www.blockchain.com/api) | 比特币支付、钱包和交易数据 | `apiKey` | Yes | Unknown |
