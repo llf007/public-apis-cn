@@ -628,6 +628,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [arcsecond.io](https://api.arcsecond.io/) | 多个天文学数据源 | No | Yes | Unknown |
 | [arXiv](https://arxiv.org/help/api/user-manual) | 策划的研究共享平台：物理、数学、定量金融和经济学 | No | Yes | Unknown |
+| [AuroraOval](https://auroraoval.com/docs) | 实时极光与空间天气预测 API（融合 NOAA SWPC 太阳风、Kp 指数与 500+ 观测点云量），免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [CalculatorLib](https://calculatorlib.com/api/docs) | 搜索并运行 8000 多个计算器（金融、税务与工资、健康、数学、日期），67 类单位换算、分步数学求解和汇率查询，支持简体、繁体中文等 12 种语言，免费无需注册，可选 API token 提高限额 | No | Yes | No |
 | [CORE](https://core.ac.uk/services#api) | 访问世界上开放获取的研究论文 | `apiKey` | Yes | Unknown |
 | [GBIF](https://www.gbif.org/developer/summary) | 全球生物多样性信息设施 | No | Yes | Yes |
