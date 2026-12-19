@@ -119,6 +119,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Atlas Cloud](https://www.atlascloud.ai) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 DeepSeek、Qwen、Kimi、GLM、GPT、Claude、Gemini 等文本模型，另有 Seedream、Seedance、Kling、Wan、Veo 等图像/视频生成接口（异步任务）；按量计费 | `apiKey` | Yes | Yes |
 | [iAgent](https://ai.iagent.dev/) | 💰 GPT / Claude API 中转，支持 Codex 和 Claude Code，可通过 CC Switch 导入配置，按模型、分组和用量计费，可逐笔查询扣费 | `apiKey` | Yes | Unknown |
 | [Impact Relay](https://impact-relay.com) | 🆓+💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 GPT、Claude、Gemini、Grok 等 40 多个模型，含数个免费模型；按 token 用量从余额扣费，支持银行卡、SBP 或加密货币充值 | `apiKey` | Yes | Yes |
+| [Kunavo](https://kunavo.com/zh) | 💰 兼容 OpenAI 与 Anthropic 接口，支持 Claude 和 GPT。可按客户分组管理密钥并导出月度用量，预付余额按量扣费 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
 | [MixAI](https://imixai.xyz/) | 💰 通过 OpenAI 兼容接口调用 GPT、Claude 和 Gemini，另提供图像生成接口，按模型、分组和用量计费 | `apiKey` | Yes | Yes |
 | [NiceAI](https://niceai.dev) | 💰 AI 接口聚合，一个兼容 OpenAI 与 Anthropic 的 API 密钥可调用 Claude、GPT、Gemini 等模型，支持 Claude Code、Codex、Gemini CLI 等客户端；按量计费 | `apiKey` | Yes | No |
