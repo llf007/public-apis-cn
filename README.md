@@ -318,6 +318,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [apilayer aviationstack](https://aviationstack.com/) | 实时航班状态和全球航空数据API | `OAuth` | Yes | Unknown |
 | [AviationAPI](https://docs.aviationapi.com) | FAA航空图表和出版物、机场信息和机场天气 | No | Yes | No |
 | [AZ511](https://www.az511.com/developers/doc) | 从ADOT API获取交通数据 | `apiKey` | Yes | Unknown |
+| [DOT Verdict](https://dotverdict.com/docs) | 美国联邦货运合规查询 API（FMCSA 承运商/USDOT/MC、OSHA 检查记录与 USCG 船舶档案），免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [Bay Area Rapid Transit](http://api.bart.gov) | BART站点和预计到达时间 | `apiKey` | No | Unknown |
 | [BC Ferries](https://www.bcferriesapi.ca) | BC Ferries的航行时间和载客量 | No | Yes | Yes |
 | [BIC-Boxtech](https://docs.bic-boxtech.org/) | 全球集装箱船队的集装箱技术详情 | `OAuth` | Yes | Unknown |
