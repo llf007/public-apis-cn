@@ -137,6 +137,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [7Timer!](http://www.7timer.info/doc.php?lang=zh-CN) | 国内除了查询慢点，好处是不需要APIKey！ | 否 | 否 | 未知 |
+| [BaroWatch](https://barowatch.com/docs) | 96 小时气压骤降速率遥测 API，提供偏头痛天气风险与钓鱼窗口分析，免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [墨迹天气API](https://www.mojicb.com/support) | 提供分钟级、公里级天气预报 | `apiKey` | 是 | 未知 |
 | [高德天气API](https://lbs.amap.com/api/webservice/guide/api/weatherinfo) | 实时和未来数天的天气预报服务 | `apiKey` | 是 | 未知 |
 | [和风天气API](https://www.qweather.com/) | 提供实时、三日、七日天气预报 | `apiKey` | 是 | 未知 |
