@@ -259,6 +259,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [TMDb](https://www.themoviedb.org/documentation/api) | 社区电影数据 | `apiKey` | Yes | Unknown |
 | [TrailerAddict](https://www.traileraddict.com/trailerapi) | 轻松从TrailerAddict嵌入预告片 | `apiKey` | No | Unknown |
 | [Trakt](https://trakt.docs.apiary.io/) | 电影和电视数据 | `apiKey` | Yes | Yes |
+| [TranscriptFetch](https://transcriptfetch.com/docs) | 💰 YouTube、TikTok、Instagram 视频字幕/转录文本 API：返回带时间戳的 JSON，视频没有字幕时可转录音频；另有三个平台的视频搜索、YouTube 频道和播放列表批量转录，以及远程 MCP 服务器；注册送 50 积分，每次成功请求 1 积分，付费套餐 $5/月起 | `apiKey` | Yes | No |
 | [TVDB](https://thetvdb.com/api-information) | 电视数据 | `apiKey` | Yes | Unknown |
 | [TVMaze](http://www.tvmaze.com/api) | 电视剧数据 | No | No | Unknown |
 | [uNoGS](https://rapidapi.com/unogs/api/unogsng) | 非官方的Netflix在线全球搜索，一个地方搜索所有Netflix地区 | `apiKey` | Yes | Yes |
