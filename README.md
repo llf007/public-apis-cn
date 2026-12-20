@@ -138,7 +138,6 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [7Timer!](http://www.7timer.info/doc.php?lang=zh-CN) | 国内除了查询慢点，好处是不需要APIKey！ | 否 | 否 | 未知 |
-| [BaroWatch](https://barowatch.com/docs) | 96 小时气压骤降速率遥测 API，提供偏头痛天气风险与钓鱼窗口分析，免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [墨迹天气API](https://www.mojicb.com/support) | 提供分钟级、公里级天气预报 | `apiKey` | 是 | 未知 |
 | [高德天气API](https://lbs.amap.com/api/webservice/guide/api/weatherinfo) | 实时和未来数天的天气预报服务 | `apiKey` | 是 | 未知 |
 | [和风天气API](https://www.qweather.com/) | 提供实时、三日、七日天气预报 | `apiKey` | 是 | 未知 |
@@ -149,6 +148,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [APIXU](https://www.apixu.com/doc/request.aspx) | 天气数据 | `apiKey` | 是 | 未知 |
 | [AQICN](https://aqicn.org/api/) | 1000多个城市的空气质量指数数据 | `apiKey` | 是 | 未知 |
 | [AviationWeather](https://www.aviationweather.gov/dataserver) | NOAA航空天气预报和观测数据 | 否 | 是 | 未知 |
+| [BaroWatch](https://barowatch.com/docs) | 96 小时气压骤降速率遥测 API，提供偏头痛天气风险与钓鱼窗口分析，免认证并提供 OpenAPI 3.1 与只读远程 MCP | 否 | 是 | 是 |
 | [ColorfulClouds](https://open.caiyunapp.com/ColorfulClouds_Weather_API) | 天气数据 | `apiKey` | 是 | 是 |
 | [Euskalmet](https://opendata.euskadi.eus/api-euskalmet/-/api-de-euskalmet/) | 巴斯克地区的气象数据 | `apiKey` | 是 | 未知 |
 | [Foreca](https://developer.foreca.com) | 天气数据 | `OAuth` | 是 | 未知 |
@@ -319,7 +319,6 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [apilayer aviationstack](https://aviationstack.com/) | 实时航班状态和全球航空数据API | `OAuth` | Yes | Unknown |
 | [AviationAPI](https://docs.aviationapi.com) | FAA航空图表和出版物、机场信息和机场天气 | No | Yes | No |
 | [AZ511](https://www.az511.com/developers/doc) | 从ADOT API获取交通数据 | `apiKey` | Yes | Unknown |
-| [DOT Verdict](https://dotverdict.com/docs) | 美国联邦货运合规查询 API（FMCSA 承运商/USDOT/MC、OSHA 检查记录与 USCG 船舶档案），免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [Bay Area Rapid Transit](http://api.bart.gov) | BART站点和预计到达时间 | `apiKey` | No | Unknown |
 | [BC Ferries](https://www.bcferriesapi.ca) | BC Ferries的航行时间和载客量 | No | Yes | Yes |
 | [BIC-Boxtech](https://docs.bic-boxtech.org/) | 全球集装箱船队的集装箱技术详情 | `OAuth` | Yes | Unknown |
@@ -328,6 +327,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Community Transit](https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints) | Transitland API | No | Yes | Unknown |
 | [Compare Flight Prices](https://rapidapi.com/obryan-software-obryan-software-default/api/compare-flight-prices/) | 跨平台比较航班价格的API | `apiKey` | Yes | Unknown |
 | [CTS](https://api.cts-strasbourg.eu/) | CTS实时API | `apiKey` | Yes | Yes |
+| [DOT Verdict](https://dotverdict.com/docs) | 美国联邦货运合规查询 API（FMCSA 承运商/USDOT/MC、OSHA 检查记录与 USCG 船舶档案），免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [Grab](https://developer.grab.com/docs/) | 跟踪配送、乘车费用、支付和积分 | `OAuth` | Yes | Unknown |
 | [GraphHopper](https://docs.graphhopper.com/) | A到B路线规划，带逐步导航指引 | `apiKey` | Yes | Unknown |
 | [Icelandic APIs](http://docs.apis.is/) | 提供冰岛相关服务的开放API | No | Yes | Unknown |
@@ -631,7 +631,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [arcsecond.io](https://api.arcsecond.io/) | 多个天文学数据源 | No | Yes | Unknown |
 | [arXiv](https://arxiv.org/help/api/user-manual) | 策划的研究共享平台：物理、数学、定量金融和经济学 | No | Yes | Unknown |
-| [AuroraOval](https://auroraoval.com/docs) | 实时极光与空间天气预测 API（融合 NOAA SWPC 太阳风、Kp 指数与 500+ 观测点云量），免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
+| [AuroraOval](https://auroraoval.com/docs) | 实时极光与空间天气预测 API：融合 NOAA SWPC 太阳风、Kp 指数与逐小时云量，给出当地极光可见度评分；免认证，提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [CalculatorLib](https://calculatorlib.com/api/docs) | 搜索并运行 8000 多个计算器（金融、税务与工资、健康、数学、日期），67 类单位换算、分步数学求解和汇率查询，支持简体、繁体中文等 12 种语言，免费无需注册，可选 API token 提高限额 | No | Yes | No |
 | [CORE](https://core.ac.uk/services#api) | 访问世界上开放获取的研究论文 | `apiKey` | Yes | Unknown |
 | [GBIF](https://www.gbif.org/developer/summary) | 全球生物多样性信息设施 | No | Yes | Yes |
@@ -812,7 +812,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [openAFRICA](https://africaopendata.org/) | 非洲开放数据的大型数据集存储库 | No | Yes | Unknown |
 | [OpenCorporates](http://api.opencorporates.com/documentation/API-Reference) | 多个国家的公司和董事数据 | `apiKey` | Yes | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | 关于国际制裁、犯罪和政治暴露人物的数据 | No | Yes | Yes |
-| [ParcelPermit](https://parcelpermit.com/docs) | 美国 20 大都会区市政建筑许可与承包商申报历史查询 API，免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | No |
+| [ParcelPermit](https://parcelpermit.com/docs) | 美国 20 大都会区市政建筑许可与承包商申报历史查询 API，免认证并提供 OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [PeakMetrics](https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news) | 新闻文章和公共数据集 | `apiKey` | Yes | Unknown |
 | [Points & Stays Travel Fine-Print](https://pointsandstays.com/data/) | 🆓 免费免认证 CC BY 4.0 旅行细则开放数据 API（航司行李费、酒店积分免度假费、旅游税与积分转点优惠），提供 JSON/CSV、OpenAPI 3.1 与只读远程 MCP | No | Yes | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | 娱乐区域、联邦土地、历史遗迹、博物馆和其他美国景点/资源 | `apiKey` | Yes | Unknown |
@@ -1743,7 +1743,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Cryptonator](https://www.cryptonator.com/api/) | 加密货币交易所汇率 | No | Yes | Unknown |
 | [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | 实时以太坊巨鲸钱包追踪 — 20,000+钱包，DEX交易买卖分类，净流量分析，信念评分 | `apiKey` | Yes | Yes |
 | [DexPaprika](https://docs.dexpaprika.com) | 链上 DEX 数据：30 多条链的流动性池、代币价格、交易和 OHLCV，另有 SSE 价格推送；免费额度无需 API Key，另有付费套餐 | No | Yes | No |
-| [DexTrading Story API](https://dextrading.com/zh-sg/developers) | 🆓 币种“背后的故事”JSON：叙事题材、上涨原因及新闻来源、日期记录，覆盖 Solana、BNB Chain、Base、以太坊等链，支持 25 种语言；无需 API Key，注册网站并在页面放置 DexTrading 链接即可免费调用 | No | Yes | Yes |
+| [DexTrading Story API](https://dextrading.com/zh-sg/developers) | 币种“背后的故事”JSON：叙事题材、上涨原因及新闻来源、日期记录，覆盖 Solana、BNB Chain、Base、以太坊等链，支持多语言；无需 API Key，登记网站并在页面放置可见的 DexTrading 链接即可免费调用 | No | Yes | Yes |
 | [dYdX](https://docs.dydx.exchange/) | 去中心化加密货币交易所 | `apiKey` | Yes | Unknown |
 | [Ethplorer](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) | 以太坊代币、余额、地址、交易历史、合约和自定义结构 | `apiKey` | Yes | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | 基于英国的加密货币交易所 | `apiKey` | Yes | Unknown |
