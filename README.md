@@ -258,7 +258,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [TMDb](https://www.themoviedb.org/documentation/api) | 社区电影数据 | `apiKey` | Yes | Unknown |
 | [TrailerAddict](https://www.traileraddict.com/trailerapi) | 轻松从TrailerAddict嵌入预告片 | `apiKey` | No | Unknown |
 | [Trakt](https://trakt.docs.apiary.io/) | 电影和电视数据 | `apiKey` | Yes | Yes |
-| [TranscriptFetch](https://transcriptfetch.com/docs) | 💰 YouTube、TikTok、Instagram 视频字幕/转录文本 API：返回带时间戳的 JSON，视频没有字幕时可转录音频；另有三个平台的视频搜索、YouTube 频道和播放列表批量转录，以及远程 MCP 服务器；注册送 50 积分，每次成功请求 1 积分，付费套餐 $5/月起 | `apiKey` | Yes | No |
+| [TranscriptFetch](https://transcriptfetch.com/docs) | 💰 YouTube、TikTok、Instagram 视频字幕/转录文本 API：返回带时间戳的 JSON，视频没有字幕时可转录音频；另有三个平台的视频搜索、YouTube 频道和播放列表批量转录，以及远程 MCP 服务器；注册含试用积分，按积分计费，另有包月套餐 | `apiKey` | Yes | No |
 | [TVDB](https://thetvdb.com/api-information) | 电视数据 | `apiKey` | Yes | Unknown |
 | [TVMaze](http://www.tvmaze.com/api) | 电视剧数据 | No | No | Unknown |
 | [uNoGS](https://rapidapi.com/unogs/api/unogsng) | 非官方的Netflix在线全球搜索，一个地方搜索所有Netflix地区 | `apiKey` | Yes | Yes |
@@ -815,7 +815,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Recreation Information Database](https://ridb.recreation.gov/) | 娱乐区域、联邦土地、历史遗迹、博物馆和其他美国景点/资源 | `apiKey` | Yes | Unknown |
 | [Scoop.it](http://www.scoop.it/dev) | 内容策展服务 | `apiKey` | No | Unknown |
 | [Socrata](https://dev.socrata.com/) | 访问世界各地政府、非营利组织和非政府组织的开放数据 | `OAuth` | Yes | Yes |
-| [Spork](https://spork.run/docs) | 🆓+💰 集网页截图、URL 转 Markdown/结构化 JSON、HTML 转 PDF、图片抠图/转换、音频转写与生图于一体的开发者 API，提供 OpenAPI 3.1、6 语言 SDK 与 OAuth 2.1 远程 MCP | `apiKey` | Yes | Yes |
+| [Spork](https://spork.run/docs) | 🆓+💰 集网页截图、URL 转 Markdown/结构化 JSON、HTML 转 PDF、图片抠图/转换、音频转写与生图于一体的开发者 API，提供 OpenAPI 3.1、多语言 SDK 与 OAuth 2.1 远程 MCP | `apiKey` | Yes | Unknown |
 | [Taro's Tarot Card Data](https://tarostarot.com/tarot-card-data) | 78张塔罗牌结构化开放数据与查询/抽牌 REST API（CC BY 4.0，含1909年公有领域牌面图） | No | Yes | Unknown |
 | [Teleport](https://developers.teleport.org/) | 生活质量数据 | No | Yes | Unknown |
 | [Umeå Open Data](https://opendata.umea.se/api/) | 瑞典北部城市Umeå的开放数据 | No | Yes | Yes |
