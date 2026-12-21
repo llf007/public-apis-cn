@@ -789,6 +789,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [18F](http://18f.github.io/API-All-the-X/) | 非官方的美国联邦政府API开发 | No | No | Unknown |
 | [API Setu](https://www.apisetu.gov.in/) | 一个印度政府平台，提供大量用于KYC、商业、教育和就业的API | No | Yes | Yes |
 | [Archive.org](https://archive.readme.io/docs) | 互联网档案馆 | No | Yes | No |
+| [beBee Jobs & Salaries](https://bebee.com/ai-apps) | 🆓 免费免认证只读远程 MCP（`https://bebee.com/mcp`，13 工具）+ OpenAPI 3.1（`/api/ai/openapi.json`）+ CC BY 4.0 开放数据集：覆盖 99 国薪资基准、城市购买力、技能溢价与职位检索 | No | Yes | Yes |
 | [Black History Facts](https://www.blackhistoryapi.io/docs) | 为网络上最大的黑人历史事实数据库之一贡献或搜索 | `apiKey` | Yes | Yes |
 | [BotsArchive](https://botsarchive.com/docs.html) | 数据库中可用Telegram机器人的JSON格式详细信息 | No | Yes | Unknown |
 | [Callook.info](https://callook.info) | 美国业余无线电呼号 | No | Yes | Unknown |
