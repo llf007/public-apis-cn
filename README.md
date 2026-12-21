@@ -1446,6 +1446,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [EVA](https://eva.pingutil.com/) | 验证电子邮件地址 | No | Yes | Yes |
 | [Guerrilla Mail](https://www.guerrillamail.com/GuerrillaMailAPI.html) | 一次性临时电子邮件地址 | No | Yes | Unknown |
 | [ImprovMX](https://improvmx.com/api) | 免费电子邮件转发服务的API | `apiKey` | Yes | Unknown |
+| [KaijuVerifier](https://kaijuverifier.com/api-docs) | 7层智能SMTP邮箱验证、Microsoft 365 全接收域名解析、196,600+ 一次性邮箱拦截及 SPF/DMARC/MTA-STS 安全检测 API | `apiKey` | Yes | Yes |
 | [Kickbox](https://open.kickbox.com/) | 电子邮件验证API | No | Yes | Yes |
 | [mail.gw](https://docs.mail.gw) | 10分钟邮箱 | No | Yes | Yes |
 | [mail.tm](https://docs.mail.tm) | 临时电子邮件服务 | No | Yes | Yes |
