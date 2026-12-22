@@ -513,7 +513,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Disqus](https://disqus.com/api/docs/auth/) | 与Disqus数据通信 | `OAuth` | Yes | Unknown |
 | [Doge-Meme](https://api.doge-meme.lol/docs) | 来自r/dogecoin的热门 meme 帖子，包含'Meme'标签 | No | Yes | Yes |
 | [Facebook](https://developers.facebook.com/) | Facebook登录、在FB上分享、社交插件、分析等 | `OAuth` | Yes | Unknown |
-| [FinderLaunch](https://finderlaunch.com/developers) | 🆓 新产品发布平台的 REST API：读取本周发布的产品、搜索产品、查看分类和各发布平台对比，无需密钥；提交产品需免费 API 密钥，免费发布在提交 30 天或更久之后上线，另有托管 MCP 服务 | No | Yes | Yes |
+| [FinderLaunch](https://finderlaunch.com/developers) | 🆓 新产品发布平台的 REST API：读取本周发布的产品、搜索产品、查看分类和各发布平台对比，无需密钥；提交产品需免费 API 密钥，免费发布在提交 65 天或更久之后上线，另有托管 MCP 服务 | No | Yes | Yes |
 | [Foursquare](https://developer.foursquare.com/) | 与Foursquare用户和地点交互（基于位置的打卡、照片、提示、活动等） | `OAuth` | Yes | Unknown |
 | [Fuck Off as a Service](https://www.foaas.com) | 让某人滚蛋 | No | Yes | Unknown |
 | [Full Contact](https://docs.fullcontact.com/) | 获取社交媒体个人资料和联系信息 | `OAuth` | Yes | Unknown |
