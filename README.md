@@ -1888,6 +1888,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Bhagavad Gita](https://bhagavadgita.io/api) | Bhagavad Gita文本 | `OAuth` | Yes | Yes |
 | [Bhagavad Gita telugu](https://gita-api.vercel.app) | 泰卢固语和奥里亚语版本的Bhagavad Gita API | No | Yes | Yes |
 | [Bible-api](https://bible-api.com/) | 支持多种语言的免费圣经API | No | Yes | Yes |
+| [bibooks](https://bibooks.org/developers) | 🆓 面向语言学习者的双语有声书库，约50种语言：搜索图书、按句获取原文与译文、获取音频链接；只读 | No | Yes | Yes |
 | [British National Bibliography](http://bnb.data.bl.uk/) | 图书 | No | No | Unknown |
 | [Crossref Metadata Search](https://github.com/CrossRef/rest-api-doc) | 图书和文章元数据 | No | Yes | Unknown |
 | [Ganjoor](https://api.ganjoor.net) | 经典波斯诗歌作品，包括访问相关手稿、朗诵和音乐曲目 | `OAuth` | Yes | Yes |
