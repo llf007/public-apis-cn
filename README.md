@@ -1326,7 +1326,6 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 ### 财务
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
-| [GuGuData 咕咕数据](https://www.gugudata.com/) | 💰 A 股、港股与美股行情、资金流向、三大财报、期权及美股 SEC EDGAR 商业数据 API，提供 OpenAPI 文档与在线 Demo 调试 | `apiKey` | Yes | Yes |
 | [VAT Validation](https://www.abstractapi.com/vat-validation-rates-api) | 验证增值税号码并计算增值税税率 | `apiKey` | Yes | Yes |
 | [Aletheia](https://aletheiaapi.com/) | 内幕交易数据、财报电话分析、财务报表等 | `apiKey` | Yes | Yes |
 | [Alpaca](https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/) | 所有美国股票和ETF的实时和历史市场数据 | `apiKey` | Yes | Yes |
@@ -1349,6 +1348,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [FRED](https://fred.stlouisfed.org/docs/api/fred/) | 来自圣路易斯联邦储备银行的经济数据 | `apiKey` | Yes | Yes |
 | [Front Accounting APIs](https://frontaccounting.com/fawiki/index.php?n=Devel.SimpleAPIModule) | Front会计是一款面向小型企业的多语言多货币软件 | `OAuth` | Yes | Yes |
 | [FXMacroData](https://fxmacrodata.com/?utm_source=github&utm_medium=referral&utm_campaign=public-apis-cn&utm_content=readme) | 22种货币的官方宏观经济数据，每条数据带发布时间戳，另有经济日历、央行利率决议和外汇汇率；美元数据无需API密钥 | `apiKey` | Yes | No |
+| [GuGuData 咕咕数据](https://www.gugudata.com/) | 💰 A 股、港股与美股行情、资金流向、三大财报、期权及美股 SEC EDGAR 商业数据 API，提供 OpenAPI 文档与在线 Demo 调试 | `apiKey` | Yes | Yes |
 | [Hotstoks](https://hotstoks.com?utm_source=public-apis) | 由SQL驱动的股票市场数据 | `apiKey` | Yes | Yes |
 | [IEX Cloud](https://iexcloud.io/docs/api/) | 实时和历史股票和市场数据 | `apiKey` | Yes | Yes |
 | [IG](https://labs.ig.com/gettingstarted) | 差价合约和点差投注市场数据 | `apiKey` | Yes | Unknown |
