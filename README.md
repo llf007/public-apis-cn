@@ -937,6 +937,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Arbeitnow](https://documenter.getpostman.com/view/18545278/UVJbJdKh) | 欧洲/远程招聘板聚合器API | No | Yes | Yes |
 | [Arbeitsamt](https://jobsuche.api.bund.dev/) | "Arbeitsamt"的API，这是一个德国招聘板聚合器 | `OAuth` | Yes | Unknown |
 | [Careerjet](https://www.careerjet.com/partners/api/) | 职位搜索引擎 | `apiKey` | No | Unknown |
+| [China Jobs Feed](https://apify.com/getascraper/china-jobs-feed) | 💰 一次搜索智联招聘、猎聘、前程无忧、中华英才网、实习僧等多个中国招聘平台，统一月薪（人民币）、城市和学历字段 | `apiKey` | Yes | Unknown |
 | [DevITjobs UK](https://devitjobs.uk/job_feed.xml) | GraphQL工作 | No | Yes | Yes |
 | [Findwork](https://findwork.dev/developers/) | 招聘板 | `apiKey` | Yes | Unknown |
 | [GraphQL Jobs](https://graphql.jobs/docs/api/) | GraphQL工作 | No | Yes | Yes |
