@@ -1667,6 +1667,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [US Autocomplete](https://www.smarty.com/docs/cloud/us-autocomplete-pro-api) | Enter address data quickly with real-time address suggestions | `apiKey` | Yes | Yes |
 | [US Extract](https://www.smarty.com/products/apis/us-extract-api) | Extract postal addresses from any text including emails | `apiKey` | Yes | Yes |
 | [US Street Address](https://www.smarty.com/docs/cloud/us-street-api) | Validate and append data for any US postal address | `apiKey` | Yes | Yes |
+| [VAT Number API](https://vatnumberapi.com/?ref=gh-public-apis-cn) | 欧盟增值税号码验证（VIES），返回公司名称和地址，每个 IP 每天 20 次免费查询，付费套餐额度更高 | No | Yes | Yes |
 | [vatlayer](https://vatlayer.com/documentation) | VAT number validation | `apiKey` | Yes | Unknown |
 
 **[⬆ 返回目录](#index)**
