@@ -1326,6 +1326,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 ### 财务
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
+| [GuGuData 咕咕数据](https://www.gugudata.com/) | 💰 A 股、港股与美股行情、资金流向、三大财报、期权及美股 SEC EDGAR 商业数据 API，提供 OpenAPI 文档与在线 Demo 调试 | `apiKey` | Yes | Yes |
 | [VAT Validation](https://www.abstractapi.com/vat-validation-rates-api) | 验证增值税号码并计算增值税税率 | `apiKey` | Yes | Yes |
 | [Aletheia](https://aletheiaapi.com/) | 内幕交易数据、财报电话分析、财务报表等 | `apiKey` | Yes | Yes |
 | [Alpaca](https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/) | 所有美国股票和ETF的实时和历史市场数据 | `apiKey` | Yes | Yes |
