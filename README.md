@@ -717,6 +717,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 ### 电话
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
+| [Arab Phone Numbers](https://arabybot.com/phone-api) | 🆓 验证并格式化22个阿拉伯国家的电话号码，并识别所属运营商 | No | Yes | Yes |
 | [Phone Validation](https://www.abstractapi.com/phone-validation-api) | 全球电话号码验证 | `apiKey` | Yes | Yes |
 | [apilayer numverify](https://numverify.com) | 电话号码验证 | `apiKey` | Yes | Unknown |
 | [Cloudmersive Validate](https://cloudmersive.com/phone-number-validation-API) | 验证国际电话号码 | `apiKey` | Yes | Yes |
