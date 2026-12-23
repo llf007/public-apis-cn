@@ -122,6 +122,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Kunavo](https://kunavo.com/zh) | 💰 兼容 OpenAI 与 Anthropic 接口，支持 Claude 和 GPT。可按客户分组管理密钥并导出月度用量，预付余额按量扣费 | `apiKey` | Yes | Yes |
 | [MartLLM](https://martllm.com) | 💰 AI 接口聚合（原名 UberLLM），一个兼容 OpenAI 和 Anthropic 的 API 密钥可调用 540 多个文本、图像、视频、音乐和语音模型（GPT、Claude、Gemini、DeepSeek、GLM、Qwen、Kimi 等）；无订阅，预付费最低 5 美元，失败的请求不收费 | `apiKey` | Yes | Yes |
 | [MixAI](https://imixai.xyz/) | 💰 通过 OpenAI 兼容接口调用 GPT、Claude 和 Gemini，另提供图像生成接口，按模型、分组和用量计费 | `apiKey` | Yes | Yes |
+| [ModelRush](https://modelrush.ai) | 💰 AI 图像/视频生成接口聚合，一个 API 密钥可调用 Wan 3、Seedance 2.6、HappyWan 等模型，视频按输出秒数计费；预付余额按量扣费，最低充值 10 美元，无需订阅 | `apiKey` | Yes | Unknown |
 | [NiceAI](https://niceai.dev) | 💰 AI 接口聚合，一个兼容 OpenAI 与 Anthropic 的 API 密钥可调用 Claude、GPT、Gemini 等模型，支持 Claude Code、Codex、Gemini CLI 等客户端；按量计费 | `apiKey` | Yes | No |
 | [onomeo](https://onomeo.com/zh) | 🆓+💰 个人运营的 AI 接口聚合站（公测中，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提），一把兼容 OpenAI 的密钥可调用约 40 个模型；约 30 个免费模型来自各服务商的免费档，按次数计，每个账号每 5 小时 30 次，不用签到、没有站内积分；Claude、GPT 等大模型和 DeepSeek 编程专线按量付费（美元余额，5 美元起充）；网页画图每个账号每天 10 张，免费；很多上游会用对话训练（每个模型页有注明） | `apiKey` | Yes | Unknown |
 | [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
