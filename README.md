@@ -788,6 +788,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [18F](http://18f.github.io/API-All-the-X/) | 非官方的美国联邦政府API开发 | No | No | Unknown |
 | [API Setu](https://www.apisetu.gov.in/) | 一个印度政府平台，提供大量用于KYC、商业、教育和就业的API | No | Yes | Yes |
+| [Arab Country Domains](https://arabyhost.com/en/arab-domains-api/) | 🆓 22个阿拉伯国家的国家顶级域名：注册机构、WHOIS 服务器、域名服务器和 DNSSEC 状态 | No | Yes | Yes |
 | [Archive.org](https://archive.readme.io/docs) | 互联网档案馆 | No | Yes | No |
 | [Black History Facts](https://www.blackhistoryapi.io/docs) | 为网络上最大的黑人历史事实数据库之一贡献或搜索 | `apiKey` | Yes | Yes |
 | [BotsArchive](https://botsarchive.com/docs.html) | 数据库中可用Telegram机器人的JSON格式详细信息 | No | Yes | Unknown |
