@@ -1286,7 +1286,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | 即将上映的MCU电影信息 | No | Yes | Unknown |
 | [xkcd](https://xkcd.com/json.html) | 以JSON格式检索xkcd漫画 | No | Yes | No |
 | [Yu-Gi-Oh!](https://db.ygoprodeck.com/api-guide/) | 游戏王TCG信息 | No | Yes | Unknown |
-| [Zenless Zone Zero Codes](https://zenlesscodes.com/about/#api) | 🆓 绝区零兑换码数据，包括有效和已过期的兑换码、奖励和日期 | No | Yes | Yes |
+| [Zenless Zone Zero Codes](https://zenlesscodes.com/about/#api) | 绝区零兑换码数据，包括有效和已过期的兑换码、奖励和日期 | No | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
@@ -1486,7 +1486,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Notion](https://developers.notion.com/docs/getting-started) | 与Notion集成 | `OAuth` | Yes | Unknown |
 | [Onyxcine PDF](https://onyxcine.com/pdf) | 无服务器 HTML/Markdown/JSON 转 PDF 与 1200x630 OG 卡片 API，有免费套餐，支持 MCP 与 n8n | `apiKey` | Yes | Yes |
 | [PandaDoc](https://developers.pandadoc.com) | DocGen和电子签名API | `apiKey` | Yes | No |
-| [PipFeed](https://pipfeed.com/) | 💰 文章解析：提交 URL，返回标题、作者、正文、Markdown 和摘要的 JSON；注册送 500 次免费调用 | `apiKey` | Yes | Yes |
+| [PipFeed](https://pipfeed.com/) | 文章解析：提交 URL，返回标题、作者、正文、Markdown 和摘要的 JSON，注册含免费调用额度 | `apiKey` | Yes | Yes |
 | [Pocket](https://getpocket.com/developer/) | 书签服务 | `OAuth` | Yes | Unknown |
 | [Podio](https://developers.podio.com) | 文件共享和生产力 | `OAuth` | Yes | Unknown |
 | [PrexView](https://prexview.com) | 将XML或JSON数据转换为PDF、HTML或图像 | `apiKey` | Yes | Unknown |
