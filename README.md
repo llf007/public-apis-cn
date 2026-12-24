@@ -1286,6 +1286,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | 即将上映的MCU电影信息 | No | Yes | Unknown |
 | [xkcd](https://xkcd.com/json.html) | 以JSON格式检索xkcd漫画 | No | Yes | No |
 | [Yu-Gi-Oh!](https://db.ygoprodeck.com/api-guide/) | 游戏王TCG信息 | No | Yes | Unknown |
+| [Zenless Zone Zero Codes](https://zenlesscodes.com/about/#api) | 🆓 绝区零兑换码数据，包括有效和已过期的兑换码、奖励和日期 | No | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
