@@ -1837,6 +1837,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Non-Working Days](https://github.com/gadael/icsdb) | Database of ICS files for non working days | No | Yes | Unknown |
 | [Non-Working Days](https://isdayoff.ru) | Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other | No | Yes | Yes |
 | [Russian Calendar](https://github.com/egno/work-calendar) | Check if a date is a Russian holiday or not | No | Yes | No |
+| [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev/embed/) | 🆓 农历干支、2027 丁未年太岁与生肖配对零鉴权确定性 JSON API（支持中英文与 OpenAPI） | No | Yes | Yes |
 | [UK Bank Holidays](https://www.gov.uk/bank-holidays.json) | Bank holidays in England and Wales, Scotland and Northern Ireland | No | Yes | Unknown |
 
 **[⬆ 返回目录](#index)**
