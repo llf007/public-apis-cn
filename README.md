@@ -513,6 +513,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Disqus](https://disqus.com/api/docs/auth/) | 与Disqus数据通信 | `OAuth` | Yes | Unknown |
 | [Doge-Meme](https://api.doge-meme.lol/docs) | 来自r/dogecoin的热门 meme 帖子，包含'Meme'标签 | No | Yes | Yes |
 | [Facebook](https://developers.facebook.com/) | Facebook登录、在FB上分享、社交插件、分析等 | `OAuth` | Yes | Unknown |
+| [FeedMCP](https://feedmcp.com/zh/docs/) | 💰 小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手及 TikTok、YouTube 等 21 个平台的公开帖子、评论、账号资料和热榜，返回统一格式的 JSON，按次计费，失败不收费，注册送 $0.10 试用额度 | `apiKey` | Yes | Yes |
 | [Foursquare](https://developer.foursquare.com/) | 与Foursquare用户和地点交互（基于位置的打卡、照片、提示、活动等） | `OAuth` | Yes | Unknown |
 | [Fuck Off as a Service](https://www.foaas.com) | 让某人滚蛋 | No | Yes | Unknown |
 | [Full Contact](https://docs.fullcontact.com/) | 获取社交媒体个人资料和联系信息 | `OAuth` | Yes | Unknown |
