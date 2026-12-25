@@ -1331,6 +1331,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [VAT Validation](https://www.abstractapi.com/vat-validation-rates-api) | 验证增值税号码并计算增值税税率 | `apiKey` | Yes | Yes |
+| [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en/api) | 韩国股市(KOSPI/KOSDAQ/KONEX)2,774家上市公司T+1收盘行情、DART监管披露与受理时间及财报JSON/CSV数据与远程MCP服务（署名非商业用途） | No | Yes | Yes |
 | [Aletheia](https://aletheiaapi.com/) | 内幕交易数据、财报电话分析、财务报表等 | `apiKey` | Yes | Yes |
 | [Alpaca](https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/) | 所有美国股票和ETF的实时和历史市场数据 | `apiKey` | Yes | Yes |
 | [Alpha Vantage](https://www.alphavantage.co/) | 实时和历史股票数据 | `apiKey` | Yes | Unknown |
