@@ -489,7 +489,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Sportmonks Cricket](https://docs.sportmonks.com/cricket/) | 实时板球比分、球员统计和幻想API | `apiKey` | Yes | Unknown |
 | [Sportmonks Football](https://docs.sportmonks.com/football/) | 足球比分/赛程、新闻API、电视频道、统计、历史、显示积分榜如英超、西甲 | `apiKey` | Yes | Unknown |
 | [Sports Odds API (BetRivers, Unibet & 22 more books)](https://apify.com/publicrecords/sports-odds-api) | 💰 BetRivers、Unibet 等24家Kambi体育博彩公司的实时赔率，并给出每个结果的最佳赔率 | `apiKey` | Yes | Unknown |
-| [SportScore](https://sportscore.com/developers/) | 免费足球、篮球、板球、网球实时比分、赛程、积分榜、射手榜和球员统计，无需API Key | No | Yes | Yes |
+| [SportScore](https://sportscore.com/developers/) | 足球、篮球、板球、网球的实时比分、赛程、积分榜、射手榜和球员统计，无需API Key | No | Yes | Yes |
 | [Squiggle](https://api.squiggle.com.au) | 澳大利亚橄榄球联盟比赛的赛程、结果和预测 | No | Yes | Yes |
 | [Strava](https://strava.github.io/api/) | 与运动员、活动等连接 | `OAuth` | Yes | Unknown |
 | [SuredBits](https://suredbits.com/api/) | 查询体育数据，包括球队、球员、比赛、比分和统计 | No | No | No |
@@ -514,7 +514,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Disqus](https://disqus.com/api/docs/auth/) | 与Disqus数据通信 | `OAuth` | Yes | Unknown |
 | [Doge-Meme](https://api.doge-meme.lol/docs) | 来自r/dogecoin的热门 meme 帖子，包含'Meme'标签 | No | Yes | Yes |
 | [Facebook](https://developers.facebook.com/) | Facebook登录、在FB上分享、社交插件、分析等 | `OAuth` | Yes | Unknown |
-| [FeedMCP](https://feedmcp.com/zh/docs/) | 💰 小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手及 TikTok、YouTube 等 21 个平台的公开帖子、评论、账号资料和热榜，返回统一格式的 JSON，按次计费，失败不收费，注册送 $0.10 试用额度 | `apiKey` | Yes | Yes |
+| [FeedMCP](https://feedmcp.com/zh/docs/) | 💰 小红书、抖音、微信公众号、视频号、微博、B站、知乎、快手及 TikTok、YouTube 等平台的公开帖子、评论、账号资料和热榜，返回统一格式的 JSON，按次计费，失败不收费 | `apiKey` | Yes | Yes |
 | [Foursquare](https://developer.foursquare.com/) | 与Foursquare用户和地点交互（基于位置的打卡、照片、提示、活动等） | `OAuth` | Yes | Unknown |
 | [Fuck Off as a Service](https://www.foaas.com) | 让某人滚蛋 | No | Yes | Unknown |
 | [Full Contact](https://docs.fullcontact.com/) | 获取社交媒体个人资料和联系信息 | `OAuth` | Yes | Unknown |
@@ -551,7 +551,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [SocialData API](https://socialdata.tools) | 读Twitter数据 | `apiKey` | 是 | 否 |
 | [XFeedAPI](https://xfeedapi.com/zh/docs) | 💰 只读查询 X（Twitter）公开数据，支持按关键词和时间范围搜索推文、读取用户时间线及按 ID 批量查询推文。提供托管 MCP，按量计费，可限期免费试用 | `apiKey` | Yes | Yes |
 | [Xquik](https://docs.xquik.com/api-reference/overview) | + X(Twitter) 数据 API，用于推文搜索、资料页推文、粉丝导出、媒体下载、发帖、监控和 Webhooks | `apiKey` | Yes | Unknown |
-| [XTikAPI](https://xtikapi.com/zh/docs) | 💰 统一读取抖音、小红书、公众号、视频号、快手、B站、微博、知乎、星图、蒲公英及 TikTok、YouTube、Instagram、X、Reddit 等 21 个平台的公开作品、评论、账号与每日热榜（257 个只读接口，支持远程 OAuth MCP，按次 $0.002 起，注册送 $0.20 免绑卡试用） | `apiKey` | Yes | No |
+| [XTikAPI](https://xtikapi.com/zh/docs) | 💰 抖音、小红书、公众号、视频号、快手、B站、微博、知乎及 TikTok、YouTube、Instagram、X、Reddit 等平台的公开作品、评论、账号与热榜数据，返回统一格式，提供 MCP | `apiKey` | Yes | No |
 | [vk](https://vk.com/dev/sites) | 读写vk数据 | `OAuth` | Yes | Unknown |
 
 **[⬆ 返回目录](#index)**
@@ -1331,7 +1331,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [VAT Validation](https://www.abstractapi.com/vat-validation-rates-api) | 验证增值税号码并计算增值税税率 | `apiKey` | Yes | Yes |
-| [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en/api) | 韩国股市(KOSPI/KOSDAQ/KONEX)2,774家上市公司T+1收盘行情、DART监管披露与受理时间及财报JSON/CSV数据与远程MCP服务（署名非商业用途） | No | Yes | Yes |
+| [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en/api) | 🆓 韩国股市（KOSPI/KOSDAQ/KONEX）上市公司收盘行情、DART 监管披露与财报的公开 JSON/CSV 数据（署名非商业使用） | No | Yes | Yes |
 | [Aletheia](https://aletheiaapi.com/) | 内幕交易数据、财报电话分析、财务报表等 | `apiKey` | Yes | Yes |
 | [Alpaca](https://alpaca.markets/docs/api-documentation/api-v2/market-data/alpaca-data-api-v2/) | 所有美国股票和ETF的实时和历史市场数据 | `apiKey` | Yes | Yes |
 | [Alpha Vantage](https://www.alphavantage.co/) | 实时和历史股票数据 | `apiKey` | Yes | Unknown |
@@ -1841,7 +1841,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Non-Working Days](https://github.com/gadael/icsdb) | Database of ICS files for non working days | No | Yes | Unknown |
 | [Non-Working Days](https://isdayoff.ru) | Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other | No | Yes | Yes |
 | [Russian Calendar](https://github.com/egno/work-calendar) | Check if a date is a Russian holiday or not | No | Yes | No |
-| [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev/embed/) | 🆓 农历干支、2027 丁未年太岁与生肖配对零鉴权确定性 JSON API（支持中英文与 OpenAPI） | No | Yes | Yes |
+| [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev/embed/) | 🆓 农历干支、太岁与生肖配对零鉴权确定性 JSON API（支持中英文与 OpenAPI） | No | Yes | Yes |
 | [UK Bank Holidays](https://www.gov.uk/bank-holidays.json) | Bank holidays in England and Wales, Scotland and Northern Ireland | No | Yes | Unknown |
 
 **[⬆ 返回目录](#index)**
