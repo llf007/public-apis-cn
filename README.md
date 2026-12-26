@@ -127,6 +127,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OpenAny](https://openany.si) | 💰 B2A 网关：一个 API Key、一个共享余额调用网页搜索、SEO 关键词数据、社交与电商数据、加密货币价格和图像生成；通过 MCP 或 REST 接入，按使用付费，无需月费订阅 | `apiKey` | Yes | Unknown |
 | [QCode.cc](https://qcode.cc) | 💰 面向 Claude Code、Codex CLI、Cursor 等 AI 编程工具的独立 API 服务：一个 API 密钥同时支持 Anthropic Messages、OpenAI（Chat Completions / Responses）和 Google Gemini 协议，可调用 Claude、GPT、Gemini、GLM、Kimi、DeepSeek、Qwen 等模型；有包月套餐与按量包 | `apiKey` | Yes | Yes |
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | 💰 面向 Codex CLI 的 API 服务，提供 5 小时使用套餐和预付费 API 额度，公开各模型的输入和输出价格 | `apiKey` | Yes | No |
+| [TokenLynk 飞梁API](https://tokenlynk.online/docs) | 💰 第三方多模型 API，按模型和分组计费，公开 JSON 价目表列出输入、输出和缓存读取单价。调用需注册并使用密钥，不向中国大陆境内用户提供服务 | `apiKey` | Yes | Unknown |
 | [水果 AI 中转站](https://www.cscxigua.com) | 💰 AI 接口聚合，一个兼容 OpenAI 的 API 密钥可调用 Claude、GPT、Gemini、DeepSeek 文本模型，另有生图接口；按 token 用量从美元余额扣费（人民币按 1 美元 = 6.8 元折算，1 美元额度起充），新注册不赠送额度，公开全部模型单价 | `apiKey` | Yes | No |
 | [脉高 mindGo](https://www.mindgoai.com/help/) | 🆓+💰 AI 智能体平台提供的模型聚合 API，一个兼容 OpenAI 与 Anthropic 的密钥可调用国内外多家模型，可接 Cherry Studio、Codex、Claude Code 等客户端；桌面智能体免费，API 按量计费，注册赠送体验额度 | `apiKey` | Yes | No |
 
