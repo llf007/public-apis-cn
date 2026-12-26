@@ -624,6 +624,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Virushee](https://api.virushee.com/) | Virushee文件/数据扫描 | No | Yes | Yes |
 | [VulDB](https://vuldb.com/?doc.api) | VulDB API允许对一个或多个项目发起查询以及交易机器人 | `apiKey` | Yes | Unknown |
 | [Webin Guardrail Firewall](https://webinstudio-plugins.github.io/webin-studio-products/guardrail.html) | 边缘 LLM 防火墙：提示词注入拦截、隐形 Unicode 标签 (U+E0000) 解码、38+ 密钥/PII 脱敏、SSRF 与 SQL 注入检测，免费预览无需密钥 | No | Yes | Yes |
+| [WhoisFreaks](https://whoisfreaks.com/documentation) | 域名和IP情报API：实时、历史和反向WHOIS，DNS记录与DNS历史，子域名，SSL证书和域名信誉 | `apiKey` | Yes | No |
 
 **[⬆ 返回目录](#index)**
 
