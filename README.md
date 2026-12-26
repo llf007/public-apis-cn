@@ -1664,6 +1664,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 ### 数据验证
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
+| [EU E-Invoice Validator API](https://einvoice-api.tryouraitools.com/docs) | 欧盟 EN 16931 / Peppol BIS 3.0 / 德国 XRechnung 3.0 电子发票 XML 合规校验 API（含免费额度，支持 MCP 与 OpenAPI） | No | Yes | Yes |
 | [Lob.com](https://lob.com/) | 美国地址验证 | `apiKey` | Yes | Unknown |
 | [Postman Echo](https://www.postman-echo.com) | 测试API服务器以接收和返回HTTP方法的值 | No | Yes | Unknown |
 | [PurgoMalum](http://www.purgomalum.com) | 针对亵渎和淫秽的内容验证器 | No | No | Unknown |
