@@ -477,6 +477,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [NBA Stats](https://any-api.com/nba_com/nba_com/docs/API_Description) | 当前和历史NBA统计 | No | Yes | Unknown |
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi) | NHL历史数据和统计 | No | Yes | Unknown |
 | [Oddsmagnet](https://data.oddsmagnet.com) | 来自多家英国博彩公司的赔率历史 | No | Yes | Yes |
+| [OddsSocket](https://oddssocket.com/docs/) | 多博彩公司体育赔率 API，通过 REST、WebSocket 和 MCP 提供 764 家博彩公司、54 个国家的赛前与滚球赔率 | `apiKey` | Yes | Unknown |
 | [OpenLigaDB](https://www.openligadb.de) | 众包体育联赛结果 | No | Yes | Yes |
 | [ParlayAPI](https://parlay-api.com/docs#quickstart) | 🆓+💰 NBA 等赛事赔率聚合，公开示例免密钥（每小时 60 次、最多 5 场），付费可选全部赛事与更多博彩公司 | No | Yes | Yes |
 | [PinnFeed](https://pinnfeed.io/docs) | 🆓+💰 通过 REST 和 WebSocket 提供实时 Pinnacle 赔率，含去水（no-vig）公平赔率和收盘赔率历史 | `apiKey` | Yes | Yes |
