@@ -796,6 +796,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Callook.info](https://callook.info) | 美国业余无线电呼号 | No | Yes | Unknown |
 | [CARTO](https://carto.com/) | 位置信息预测 | `apiKey` | Yes | Unknown |
 | [CollegeScoreCard.ed.gov](https://collegescorecard.ed.gov/data/) | 美国高等教育机构数据 | No | Yes | Unknown |
+| [DataRoute](https://dataroute.dev) | 🆓+💰 统一公开数据 API 网关与 Streamable HTTP MCP 中心，提供社交（X/Reddit/YouTube/TikTok/Instagram）、站点情报（DNS/TLS/RDAP/Tranco/Majestic）、网页抓取与搜索共 20 条实时路由，按 HTTP 200 成功计费 | `apiKey` | Yes | Unknown |
 | [Enigma Public](https://developers.enigma.com/docs) | 最广泛的公共数据集合 | `apiKey` | Yes | Yes |
 | [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/public-records) | 🆓+💰 面向 AI 智能体的 API 聚合平台，用一个 Firecrawl API 密钥调用公共记录数据提供商（政府合同、法院文书、专利、公司注册信息、制裁名单），支持 API、MCP 和 CLI | `apiKey` | Yes | Unknown |
 | [French Address Search](https://geo.api.gouv.fr/adresse) | 通过法国政府进行地址搜索 | No | Yes | Unknown |
