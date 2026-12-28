@@ -165,6 +165,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OpenWeatherMap](https://openweathermap.org/api) | 天气数据 | `apiKey` | 是 | 未知 |
 | [QWeather](https://dev.qweather.com/en/) | 基于位置的天气数据 | `apiKey` | 是 | 是 |
 | [RainViewer](https://www.rainviewer.com/api.html) | 从互联网上不同网站收集的雷达数据 | 否 | 是 | 未知 |
+| [ROWNDTECH](https://rowndtech.com/zh/) | 81个机场的实时气温，每分钟更新，含当日最高和最低气温（付费，可免费试用3天） | `apiKey` | 是 | 否 |
 | [Storm Glass](https://stormglass.io/) | 来自多个源的全球海洋天气 | `apiKey` | 是 | 是 |
 | [Tomorrow](https://docs.tomorrow.io) | 使用专有技术提供的天气API | `apiKey` | 是 | 未知 |
 | [US Weather](https://www.weather.gov/documentation/services-web-api) | 美国国家气象局 | 否 | 是 | 是 |
