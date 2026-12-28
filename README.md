@@ -1871,6 +1871,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Redash](https://redash.io/help/user-guide/integrations-and-api/api) | 访问Redash上的查询和仪表板 | `apiKey` | Yes | Yes |
 | [Sirenic](https://api.sirenic.eu/en/api) | 🆓+💰 法国及欧洲官方企业登记数据：企业搜索、企业档案、已备案年报、KYB 档案、制裁名单筛查、增值税（VIES）和 IBAN 校验；免费 API 密钥（邮箱注册，无需银行卡）每月 150 次调用，或用 x402 按次付费 | `apiKey` | Yes | Yes |
 | [Smartsheet](https://smartsheet.redoc.ly/) | 允许您以编程方式访问Smartsheet数据和账户信息 | `OAuth` | Yes | No |
+| [Stepthrough Maker APIs](https://ynteractive.com/content/ai-tools/submit-api) | 🆓 面向应用开发者的免费 JSON API：搜索 3,200+ 个经人工审核的 AI 工具目录、查找替代工具、获取带核实日期的产品发布目录清单，并可提交工具免费收录 | No | Yes | Yes |
 | [Square](https://developer.squareup.com/reference/square) | 简化支付流程、管理退款并帮助客户在线结账的简单方式 | `OAuth` | Yes | Unknown |
 | [SwiftKanban](https://www.digite.com/knowledge-base/swiftkanban/article/api-for-swift-kanban-web-services/#restapi) | Kanban软件，可视化工作，提高组织的交付时间、吞吐量和生产力 | `apiKey` | Yes | Unknown |
 | [Tenders in Hungary](https://tenders.guru/hu/api) | 获取匈牙利采购数据的JSON格式 | No | Yes | Unknown |
