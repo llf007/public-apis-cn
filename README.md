@@ -1035,6 +1035,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [INEI](http://iinei.inei.gob.pe/microdatos/) | 秘鲁统计政府开放数据 | No | No | Unknown |
 | [Interpol Red Notices](https://interpol.api.bund.dev/) | 访问和搜索国际刑警组织红色通缉令 | No | Yes | Unknown |
 | [Istanbul (İBB) Open Data](https://data.ibb.gov.tr) | 伊斯坦布尔大都会市（İBB）的数据集 | No | Yes | Unknown |
+| [KG SERVICES Data](https://kg-services-data-api.apps.grok.bot) | 🆓 英国和欧盟公共数据API：公共招标、临床试验、英国规划与棕地、CQC护理机构和食品卫生评级 | No | Yes | Yes |
 | [National Park Service, US](https://www.nps.gov/subjects/developer/) | 美国国家公园管理局的数据 | `apiKey` | Yes | Yes |
 | [Open Government, ACT](https://www.data.act.gov.au/) | 澳大利亚首都领地开放数据 | No | Yes | Unknown |
 | [Open Government, Argentina](https://datos.gob.ar/) | 阿根廷政府开放数据 | No | Yes | Unknown |
