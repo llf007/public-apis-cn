@@ -1621,6 +1621,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OpenAPIHub](https://hub.openapihub.com/) | 一体化API平台 | `X-Mashape-Key` | Yes | Unknown |
 | [OpenGraphr](https://opengraphr.com/docs/1.0/overview) | 非常简单的API，用于从URL检索Open Graph数据 | `apiKey` | Yes | Unknown |
 | [oyyi](https://oyyi.xyz/docs/1.0) | 用于假数据、图像/视频转换、优化、PDF优化和缩略图生成的API | No | Yes | Yes |
+| [PageFacet](https://pagefacet.dev/docs) | 🆓+💰 公开网页截图（1440x900 / 390x844）、纯净 Markdown 提取、ComputedDesign 设计令牌与 DNS/TLS 站点检查 API 及托管 MCP 服务；免绑卡试用 $0.30（3,000 credits），按量永不过期，业务失败与 24 小时缓存命中计 $0 | `apiKey` | Yes | Yes |
 | [PageCDN](https://pagecdn.com/docs/public-api) | PageCDN上JavaScript、CSS和字体库的公共API | `apiKey` | Yes | Yes |
 | [Postman](https://www.postman.com/postman/workspace/postman-public-workspace/documentation/12959542-c8142d51-e97c-46b6-bd77-52bb66712c9a) | 测试API的工具 | `apiKey` | Yes | Unknown |
 | [ProxyCrawl](https://proxycrawl.com) | 反验证码抓取和爬取服务 | `apiKey` | Yes | Unknown |
