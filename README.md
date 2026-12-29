@@ -381,6 +381,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Tripadvisor](https://developer-tripadvisor.com/home/) | 酒店、餐厅、景点或目的地的评分内容 | `apiKey` | Yes | Unknown |
 | [Uber](https://developer.uber.com/products) | Uber乘车请求和价格估算 | `OAuth` | Yes | Yes |
 | [Velib metropolis, Paris, France](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole) | Velib开放数据API | No | Yes | No |
+| [WhatFliesWhere](https://whatflieswhere.com/api) | 全球航线和航班时刻，含航班号、执飞日期、起降时间、机型和季节性航线的起止日期 | `apiKey` | Yes | Yes |
 
 **[⬆ 返回目录](#index)**
 
