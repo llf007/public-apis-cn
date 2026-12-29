@@ -572,6 +572,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | 通过发布、管理广告和与OLX用户交流来与本地网站集成 | `apiKey` | Yes | Unknown |
 | [Rappi](https://dev-portal.rappi.com/) | 管理Rappi应用中的订单 | `OAuth` | Yes | Unknown |
 | [Shopee](https://open.shopee.com/documents?version=1) | Shopee官方API，用于集成Shopee的各种服务 | `apiKey` | Yes | Unknown |
+| [Shuka Planet 数卡星球](https://shukaplanet.com) | 🆓 AI订阅中文市场价比价：ChatGPT Plus/Claude Pro/Gemini报价、质保与付款风险，免费JSON/MCP免key | No | Yes | Yes |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia官方API，用于集成Tokopedia的各种服务 | `OAuth` | Yes | Unknown |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST API，用于在WordPress网站中创建、读取、更新和删除JSON格式的数据 | `apiKey` | Yes | Yes |
 
