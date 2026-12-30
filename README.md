@@ -1850,6 +1850,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [Apache Superset](https://superset.apache.org/docs/api) | 管理Superset上的BI仪表板和数据源的API | `apiKey` | Yes | Yes |
+| [AskPull](https://askpull.app/docs) | 💰 把问题发到豆包、DeepSeek、元宝、千问、Kimi、文心、ChatGPT、Gemini 等 AI 平台的网页和 App，返回回答、引用来源和搜索词，并可统计品牌提及率；按有效回答计费，每条 $0.0016 起，采集失败不收费 | `apiKey` | Yes | No |
 | [Autotouch AI](https://www.autotouch.ai/docs/api) | 💰 AI 销售触达与客户开发 REST API：管理线索与公司数据、研究表（Research Tables）、邮箱与手机号信息补全、多渠道跟进序列和 Webhook 事件，另提供托管 MCP 服务 | `apiKey` | Yes | Unknown |
 | [Charity Search](http://charityapi.orghunter.com/) | 非营利慈善数据 | `apiKey` | No | Unknown |
 | [Clearbit Logo](https://clearbit.com/docs#logo-api) | 搜索公司标志并将其嵌入您的项目中 | `apiKey` | Yes | Unknown |
