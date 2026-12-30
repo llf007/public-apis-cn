@@ -1764,6 +1764,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Mempool](https://mempool.space/api) | 专注于交易费用的比特币API服务 | No | Yes | No |
 | [MercadoBitcoin](https://www.mercadobitcoin.com.br/api-doc/) | 巴西加密货币信息 | No | Yes | Unknown |
 | [Messari](https://messari.io/api) | 为数千种加密资产提供API端点 | No | Yes | Unknown |
+| [MintMe](https://www.mintme.com/dev/documentation/v2) | 加密货币交易所与代币创建平台的公开行情：市场概览、行情、订单簿和成交记录 | No | Yes | Yes |
 | [Nexchange](https://nexchange2.docs.apiary.io/) | 自动化加密货币兑换服务 | No | No | Yes |
 | [Nomics](https://nomics.com/docs/) | 历史和实时加密货币价格和市场数据 | `apiKey` | Yes | Yes |
 | [NovaDax](https://doc.novadax.com/en-US/#introduction) | NovaDAX API，用于访问所有市场数据、交易管理端点 | `apiKey` | Yes | Unknown |
