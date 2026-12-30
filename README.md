@@ -1390,6 +1390,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 |:---|:---|:---|:---|:---|
 | [Eventbrite](https://www.eventbrite.com/platform/api/) | 查找活动 | `OAuth` | Yes | Unknown |
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json) | 🆓 每日更新的韩国公共机构有奖活动（问答、问卷、礼品券）API，含截止日期与攻略；响应中另含独立的赞助广告对象 | No | Yes | Yes |
 | [SeatGeek](https://platform.seatgeek.com/) | 搜索活动、场馆和表演者 | `apiKey` | Yes | Unknown |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | 搜索活动、景点或场馆 | `apiKey` | Yes | Unknown |
 
