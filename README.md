@@ -335,6 +335,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Land Transport Authority DataMall, Singapore](https://datamall.lta.gov.sg/content/dam/datamall/datasets/LTA_DataMall_API_User_Guide.pdf) | 新加坡交通信息 | `apiKey` | No | Unknown |
 | [Metro Lisboa](http://app.metrolisboa.pt/status/getLinhas.php) | 地铁线路延误情况 | No | No | No |
 | [Navitia](https://doc.navitia.io/) | 用于构建交通应用的开放API | `apiKey` | Yes | Unknown |
+| [NuboTrip](https://nubotrip.com/api/public/travel-dossier.json) | 🆓 免费免认证 CC-BY-4.0 全球签证/数字入境卡、漫游与 5G eSIM 对比及 EU261 航班延误赔付旅行开放数据 API，提供 JSON 与只读远程 MCP（https://nubotrip.com/mcp） | No | Yes | Yes |
 | [Open Charge Map](https://openchargemap.org/site/develop/api) | 全球电动汽车充电站公共注册表 | `apiKey` | Yes | Yes |
 | [OpenSky Network](https://opensky-network.org/apidoc/index.html) | 免费实时ADS-B航空数据 | No | Yes | Unknown |
 | [Railway Transport for France](https://www.digital.sncf.com/startup/api) | SNCF公共API | `apiKey` | Yes | Unknown |
