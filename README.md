@@ -1770,6 +1770,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [OKEx](https://www.okex.com/docs/) | 基于塞舌尔的加密货币交易所 | `apiKey` | Yes | Unknown |
 | [OursMeme](https://ours.meme/) | BNB Chain 测试网永续合约与 meme 代币平台：BTC/ETH/XAU 等公开行情、持仓与排行榜查询免认证，提供 OpenAPI 与远程 MCP；交易需钱包签名申请的 API Key | No | Yes | Yes |
 | [Poloniex](https://docs.poloniex.com) | 基于美国的数字资产交易所 | `apiKey` | Yes | Unknown |
+| [Silent.Exchange](https://silent.exchange/developers) | 🆓 无需用户注册的加密货币兑换API：1,100+币种和网络（具体列表随市场可用性变化），提供OpenAPI规范 | `apiKey` | Yes | Unknown |
 | [Solana JSON RPC](https://docs.solana.com/developing/clients/jsonrpc-api) | 提供各种与Solana区块链交互的端点 | No | Yes | Unknown |
 | [Technical Analysis](https://technical-analysis-api.com) | 加密货币价格和技术分析 | `apiKey` | Yes | No |
 | [TronixRent](https://tronix.rent/tron-energy-api) | 查询 TRON 能量与带宽套餐的 TRX 报价及预计燃烧量，仅供查询，实际租赁需付费 | No | Yes | No |
