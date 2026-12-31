@@ -1602,6 +1602,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [JSONbin.io](https://jsonbin.io) | 免费JSON存储服务。适用于小型Web应用、网站和移动应用 | `apiKey` | Yes | Yes |
 | [Kroki](https://kroki.io) | 从文本描述创建图表 | No | Yes | Yes |
 | [License-API](https://github.com/cmccandless/license-api/blob/master/README.md) | choosealicense.com的非官方REST API | No | Yes | No |
+| [LogBrew](https://docs.logbrew.co/zh-Hans/reference/telemetry-api) | 错误监控、日志、分布式链路追踪与产品分析 REST 及 OpenTelemetry (OTLP) 接口，提供免费额度 | `apiKey` | Yes | Yes |
 | [Logs.to](https://logs.to/) | 生成日志 | `apiKey` | Yes | Unknown |
 | [Lua Decompiler](https://lua-decompiler.ferib.dev/) | 在线Lua 5.1反编译器 | No | Yes | Yes |
 | [MAC address vendor lookup](https://macaddress.io/api) | 检索给定MAC地址或OUI的供应商详情和其他信息 | `apiKey` | Yes | Yes |
