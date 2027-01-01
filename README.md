@@ -244,6 +244,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Open Movie Database](http://www.omdbapi.com/) | 电影信息 | `apiKey` | Yes | Unknown |
 | [Owen Wilson Wow](https://owen-wilson-wow-api.herokuapp.com) | 演员Owen Wilson在电影中"wow"感叹的API | No | Yes | Yes |
 | [Ron Swanson Quotes](https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api) | 电视节目 | No | Yes | Unknown |
+| [ShortsMonkey](https://www.shortsmonkey.com/zh/docs) | 🆓 按关键词和播放量与订阅量之比查找 YouTube 小频道的热门短片和长视频，每个账号每天可免费调用 10 次数据接口 | `apiKey` | Yes | No |
 | [Simkl](https://simkl.docs.apiary.io) | 电影、电视和动漫数据 | `apiKey` | Yes | Unknown |
 | [STAPI](http://stapi.co) | 所有星际迷航信息 | No | No | No |
 | [Stranger Things Quotes](https://github.com/shadowoff09/strangerthings-quotes) | 返回怪奇物语语录 | No | Yes | Unknown |
