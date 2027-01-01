@@ -1286,6 +1286,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Warface (non-official)](https://api.wfstats.cf) | 官方API代理，具有更好的数据结构和更多功能 | No | Yes | No |
 | [Wargaming.net](https://developers.wargaming.net/) | Wargaming.net信息和统计 | `apiKey` | Yes | No |
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | 即将上映的MCU电影信息 | No | Yes | Unknown |
+| [WOK Steam API](https://woksteamapi.com/zh/docs) | 🆓+💰 第三方 API，可查询 Steam 公开库存、物品价格和玩家资料。免费版需绑定 Discord 账号并保持 WOK Discord 服务器成员身份 | `apiKey` | Yes | No |
 | [xkcd](https://xkcd.com/json.html) | 以JSON格式检索xkcd漫画 | No | Yes | No |
 | [Yu-Gi-Oh!](https://db.ygoprodeck.com/api-guide/) | 游戏王TCG信息 | No | Yes | Unknown |
 | [Zenless Zone Zero Codes](https://zenlesscodes.com/about/#api) | 绝区零兑换码数据，包括有效和已过期的兑换码、奖励和日期 | No | Yes | Yes |
