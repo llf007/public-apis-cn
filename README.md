@@ -800,6 +800,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/public-records) | 🆓+💰 面向 AI 智能体的 API 聚合平台，用一个 Firecrawl API 密钥调用公共记录数据提供商（政府合同、法院文书、专利、公司注册信息、制裁名单），支持 API、MCP 和 CLI | `apiKey` | Yes | Unknown |
 | [French Address Search](https://geo.api.gouv.fr/adresse) | 通过法国政府进行地址搜索 | No | Yes | Unknown |
 | [GENESIS](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) | 德国联邦统计局 | `OAuth` | Yes | Unknown |
+| [GiftBack](https://github.com/JohnLemonNFT/giftback-open-data) | 免费免登录托管 Streamable HTTP MCP 接口（`https://joingiftback.com/api/mcp`，14 个工具与 6 个引导提示）及 CC-BY-4.0 礼品清单/婚礼现金基金费率/团队交换开放 JSON 数据集（GiftBack 0% 平台费，支付应用可能收取各自的信用卡费用） | No | Yes | Yes |
 | [Joshua Project](https://api.joshuaproject.net/) | 世界上基督徒最少的民族群体 | `apiKey` | Yes | Unknown |
 | [Kaggle](https://www.kaggle.com/docs/api) | 创建和交互数据集、笔记本，并与Kaggle连接 | `apiKey` | Yes | Unknown |
 | [Lantern Works](https://thelanternworks.com/api/) | 🆓 GPU 云租赁价格、价格变动与优惠的免费只读 JSON 数据接口，数据采用 CC BY 4.0 | No | Yes | Yes |
